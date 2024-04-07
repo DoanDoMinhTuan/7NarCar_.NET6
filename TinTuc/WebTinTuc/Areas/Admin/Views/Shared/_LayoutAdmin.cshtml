@@ -1,0 +1,529 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>@ViewBag.Title</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="https://www.mobifone.vn/assets/source/icons/mobifone_favicon.png">
+    <!-- UltraNews CSS  -->
+    <link rel="stylesheet" href="~/Assets/Admin/assets/css/style.css">
+    <link rel="stylesheet" href="~/Assets/Admin/assets/css/widgets.css">
+    <link rel="stylesheet" href="~/Assets/Admin/assets/css/color.css">
+    <link rel="stylesheet" href="~/Assets/Admin/assets/css/responsive.css">
+</head>
+
+<body>
+    <div class="scroll-progress primary-bg"></div>
+    <!-- Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="text-center">
+                    <div data-loader="spinner"></div>
+                    <p>Mobifone loading ...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="main-wrap">
+        <!--Offcanvas sidebar-->
+        <aside id="sidebar-wrapper" class="custom-scrollbar offcanvas-sidebar">
+            <button class="off-canvas-close"><i class="ti-close"></i></button>
+            <div class="sidebar-inner">
+                <!--Categories-->
+                <div class="sidebar-widget widget_categories mb-50">
+                    <div class="widget-header position-relative mb-20">
+                        <h5 class="widget-title mt-5">Categories</h5>
+                    </div>
+                    <div class="post-block-list post-module-1 post-module-5">
+                        <ul>
+                            <li class="cat-item cat-item-2"><a href='category.htm'>Beauty</a> (3)</li>
+                            <li class="cat-item cat-item-3"><a href='category.htm'>Book</a> (6)</li>
+                            <li class="cat-item cat-item-4"><a href='category.htm'>Design</a> (4)</li>
+                            <li class="cat-item cat-item-5"><a href='category.htm'>Fashion</a> (3)</li>
+                            <li class="cat-item cat-item-6"><a href='category.htm'>Lifestyle</a> (6)</li>
+                            <li class="cat-item cat-item-7"><a href='category.htm'>Travel</a> (2)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="sidebar-widget widget-latest-posts mb-30">
+                    <div class="widget-header position-relative mb-30">
+                        <h5 class="widget-title mt-5 mb-30">Fashion</h5>
+                    </div>
+                    <div class="post-block-list post-module-1 post-module-5">
+                        <ul class="list-post">
+                            <li class="mb-30">
+                                <div class="d-flex">
+                                    <div class="post-thumb d-flex mr-15 border-radius-5 img-hover-scale">
+                                        <a class='color-white' href='single.htm'>
+                                            <img src="~/Assets/Admin/assets/imgs/thumbnail-1.jpg" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="post-content media-body">
+                                        <h6 class="post-title mb-10 text-limit-2-row"><a href='single.htm'>Traveling Tends to Magnify All Human Emotions</a></h6>
+                                        <div class="entry-meta meta-1 font-x-small color-grey">
+                                            <span class="post-on">25 April</span>
+                                            <span class="hit-count has-dot">26k Views</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="mb-30">
+                                <div class="d-flex">
+                                    <div class="post-thumb d-flex mr-15 border-radius-5 img-hover-scale">
+                                        <a class='color-white' href='single.htm'>
+                                            <img src="~/Assets/Admin/assets/imgs/thumbnail-2.jpg" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="post-content media-body">
+                                        <h6 class="post-title mb-10 text-limit-2-row"><a href='single.htm'>The Luxury Of Traveling With Yacht</a></h6>
+                                        <div class="entry-meta meta-1 font-x-small color-grey mt-10">
+                                            <span class="post-on">25 April</span>
+                                            <span class="hit-count has-dot">37k Views</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="mb-30">
+                                <div class="d-flex">
+                                    <div class="post-thumb d-flex mr-15 border-radius-5 img-hover-scale">
+                                        <a class='color-white' href='single.htm'>
+                                            <img src="~/Assets/Admin/assets/imgs/thumbnail-3.jpg" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="post-content media-body">
+                                        <h6 class="post-title mb-10 text-limit-2-row"><a href='single.htm'>Last Minute Festive Packages From Superbreak</a></h6>
+                                        <div class="entry-meta meta-1 font-x-small color-grey mt-10">
+                                            <span class="post-on">25 April</span>
+                                            <span class="hit-count has-dot">54k Views</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="mb-30">
+                                <div class="d-flex">
+                                    <div class="post-thumb d-flex mr-15 border-radius-5 img-hover-scale">
+                                        <a class='color-white' href='single.htm'>
+                                            <img src="~/Assets/Admin/assets/imgs/thumbnail-4.jpg" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="post-content media-body">
+                                        <h6 class="post-title mb-10 text-limit-2-row"><a href='single.htm'>Last Minute Festive Packages From Superbreak</a></h6>
+                                        <div class="entry-meta meta-1 font-x-small color-grey mt-10">
+                                            <span class="post-on">25 April</span>
+                                            <span class="hit-count has-dot">54k Views</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="mb-30">
+                                <div class="d-flex">
+                                    <div class="post-thumb d-flex mr-15 border-radius-5 img-hover-scale">
+                                        <a class='color-white' href='single.htm'>
+                                            <img src="~/Assets/Admin/assets/imgs/thumbnail-5.jpg" alt="">
+                                        </a>
+                                    </div>
+                                    <div class="post-content media-body">
+                                        <h6 class="post-title mb-10 text-limit-2-row"><a href='single.htm'>Last Minute Festive Packages From Superbreak</a></h6>
+                                        <div class="entry-meta meta-1 font-x-small color-grey mt-10">
+                                            <span class="post-on">25 April</span>
+                                            <span class="hit-count has-dot">54k Views</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="sidebar-widget widget-ads mb-30">
+                    <a href="~/Assets/Admin/assets/imgs/news-1.jpg" class="play-video" data-animate="zoomIn" data-duration="1.5s" data-delay="0.1s">
+                        <img src="~/Assets/Admin/assets/imgs/ads-1.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </aside>
+        <!-- Main Wrap Start -->
+        <header class="main-header header-style-1">
+            <div class="top-bar pt-10 pb-10 background-white d-none d-md-block">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-6">
+                            <div class="language d-inline-block font-small">
+                                <div id="langMenuDropdow" class="dropdown-menu dropdown-menu-left" aria-labelledby="langMenu">
+                                    <a class="dropdown-item" href="#">Français</a>
+                                    <a class="dropdown-item" href="#">English</a>
+                                    <a class="dropdown-item" href="#">Deutsch</a>
+                                    <a class="dropdown-item" href="#">РУССКИЙ</a>
+                                </div>
+                                <a class="dropdown-toggle" href="#" role="button" id="langMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <i class="ti-world mr-5"></i>
+                                    <span>VN</span>
+                                </a>
+                            </div>
+                            <div id="datetime" class="d-inline-block">
+                                <ul>
+                                    <li><span class="font-small">Xin chào!</span></li>
+                                    @*<li><span class="font-small"><i class="ti-calendar mr-5"></i></span></li>*@
+                                    <li>
+                                        @*<a class="active" href="#"><span class="font-small"><i class="ti-book mr-5"></i>Tin tức mới.</span></a>*@
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-6 text-right">
+                            <ul class="header-social-network d-inline-block list-inline">
+                                <li class="list-inline-item"><a class="social-icon facebook-icon text-xs-center" target="_blank" href="#"><i class="ti-facebook"></i></a></li>
+                                <li class="list-inline-item"><a class="social-icon twitter-icon text-xs-center" target="_blank" href="#"><i class="ti-twitter-alt"></i></a></li>
+                                <li class="list-inline-item"><a class="social-icon pinterest-icon text-xs-center" target="_blank" href="#"><i class="ti-pinterest"></i></a></li>
+                                <li class="list-inline-item"><a class="social-icon instagram-icon text-xs-center" target="_blank" href="#"><i class="ti-instagram"></i></a></li>
+                            </ul>
+                            <div class="vline-space d-inline-block"></div>
+                            <div class="user-account d-inline-block font-small">
+                                <a class="dropdown-toggle" href="#" role="button" id="userMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <i class="ti-user"></i>
+                                    <span>Đăng nhập</span>
+                                </a>
+                                <div id="userMenuDropdow" class="dropdown-menu dropdown-menu-right" aria-labelledby="userMenu">
+                                    <a class="dropdown-item" href="#"><i class="ti-pencil-alt"></i>Edit Profile</a>
+                                    <a class="dropdown-item" href="#"><i class="ti-settings"></i>Account Settings</a>
+                                    <a class="dropdown-item" href="#"><i class="ti-stats-up"></i>Your Dashboard</a>
+                                    <a class="dropdown-item" href="#"><i class="ti-heart"></i>Your Favorites</a>
+                                    <div class="dropdown-divider"></div>
+                                    <a class='dropdown-item' href='login.htm'><i class="ti-share"></i>Logout</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--End top bar-->
+            <div class="header-logo background-white text-center pt-40 pb-40 d-none d-lg-block">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <a href='/Admin/Home/Index'>
+                                <img class="logo-img d-inline" src="~/Assets/Admin/assets/imgs/logo_Mobifone.png" alt="Logo Mobifone">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--End logo-->
+            <div class="header-bottom header-sticky background-white text-center">
+                <div class="mobile_menu d-lg-none d-block"></div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="off-canvas-toggle-cover">
+                                <div class="off-canvas-toggle hidden d-inline-block ml-15" id="off-canvas-toggle">
+                                    <span></span>
+                                    <p class="font-small d-none d-md-inline">Tất cả</p>
+                                </div>
+                            </div>
+                            <div class="logo-tablet d-md-inline d-lg-none d-none">
+                                <a href='index.htm'>
+                                    <img class="logo-img d-inline" src="~/Assets/Admin/assets/imgs/logo-tablet.png" alt="">
+                                </a>
+                            </div>
+                            <div class="logo-mobile d-inline d-md-none">
+                                <a href='index.htm'>
+                                    <img class="logo-img d-inline" src="~/Assets/Admin/assets/imgs/logo-mobile.png" alt="">
+                                </a>
+                            </div>
+                            <!-- Main-menu -->
+                            <div class="main-nav text-center d-none d-lg-block">
+                                <nav>
+                                    <ul id="navigation" class="main-menu">
+                                        @*<li class="menu-item-has-children">
+                                                <a href='/Admin/Home/Index'>Trang chủ</a>
+                                            </li>*@
+                                        <li><a href='/Admin/Home/Index'>Trang chủ</a></li>
+                                        <li><a href='/Admin/BaiViet/BaivietMoi'>Bài Viết Mới</a></li>
+                                        <li class="menu-item-has-children">
+                                            <a href='shop-category.htm'>Shop</a>
+                                            <ul class="sub-menu">
+                                                <li><a href='shop-cart.htm'>Cart</a></li>
+                                                <li><a href='shop-checkout.htm'>Checkout</a></li>
+                                                <li><a href='shop-account.htm'>My Account</a></li>
+                                                <li><a href='shop-wishlist.htm'>Wishlist</a></li>
+                                                <li><a href='shop-compare.htm'>Compare</a></li>
+                                                <li><a href='shop-order.htm'>Order completed</a></li>
+                                                <li><a href='shop-product-detail.htm'>Product details</a></li>
+                                                <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href='about.htm'>About</a></li>
+                                        <li class="menu-item-has-children">
+                                            <a href='category.htm'>Category</a>
+                                            <ul class="sub-menu">
+                                                <li><a href='category.htm'>List</a></li>
+                                                <li><a href='category-grid.htm'>Grid</a></li>
+                                                <li><a href='category-metro.htm'>Metro</a></li>
+                                                <li><a href='category-big.htm'>Big</a></li>
+                                            </ul>
+                                        </li>
+                                        <li class="menu-item-has-children">
+                                            <a href='single.htm'>Posts</a>
+                                            <ul class="sub-menu">
+                                                <li><a href='single.htm'>Layout 1</a></li>
+                                                <li><a href='single-2.htm'>Layout 2</a></li>
+                                                <li><a href='single-3.htm'>Layout 3</a></li>
+                                            </ul>
+                                        </li>
+                                        <li class="menu-item-has-children">
+                                            <a href="#">Pages</a>
+                                            <ul class="sub-menu">
+                                                <li><a href='404.htm'>404</a></li>
+                                                <li><a href='author.htm'>Author</a></li>
+                                                <li><a href='search.htm'>Search</a></li>
+                                                <li><a href='login.htm'>Login</a></li>
+                                                <li><a href='signup.htm'>Signup</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href='contact.htm'>Contact</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <!-- Search -->
+                            <div class="search-button">
+                                <button class="search-icon"><i class="ti-search"></i></button>
+                                <span class="search-close float-right font-small"><i class="ti-close mr-5"></i>CLOSE</span>
+                            </div>
+                            <!-- Shopping cart -->
+                            <div class="nav-shopping-cart" style="display:none">
+                                <div class="dropdown cart_dropdown">
+                                    <a class="cart-icon nav-link cart_trigger" href="#" data-toggle="dropdown" aria-expanded="false">
+                                        <span class="position-relative">
+                                            <i class="ti-bag"></i>
+                                            <span class="cart_count">2</span>
+                                        </span>
+                                    </a>
+                                    <div class="cart_box dropdown-menu dropdown-menu-right keep-open">
+                                        <ul class="cart_list">
+                                            <li>
+                                                <img class="float-left" src="~/Assets/Admin/assets/imgs/shop/thumbnail/product-1-1.jpg" alt="cart_thumb1">
+                                                <a href="#">Dead Men Womens2</a>
+                                                <a href="#" class="item_remove font-small"><i class="ti-close"></i></a>
+                                                <span class="cart_quantity"> 1 x <span class="cart_amount"> <span class="price_symbole">$</span></span>75.00</span>
+                                            </li>
+                                            <li>
+                                                <img class="float-left" src="~/Assets/Admin/assets/imgs/shop/thumbnail/product-9-1.jpg" alt="cart_thumb1">
+                                                <a href="#">Zoo Puzzle Kids</a>
+                                                <a href="#" class="item_remove font-small"><i class="ti-close"></i></a>
+                                                <span class="cart_quantity"> 2 x <span class="cart_amount"> <span class="price_symbole">$</span></span>25.00</span>
+                                            </li>
+                                        </ul>
+                                        <div class="cart_footer mt-15 pb-15">
+                                            <p class="cart_total"><strong>Subtotal:</strong> <span class="cart_price"> <span class="price_symbole">$</span></span>125.00</p>
+                                            <p class="cart_buttons">
+                                                <a class='btn btn-dark view-cart' href='shop-cart.htm'><i class="ti-shopping-cart mr-5"></i>View Cart</a>
+                                                <a class='btn checkout' href='shop-checkout.htm'><i class="ti-check-box mr-5"></i>Checkout</a>
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        @RenderBody()
+        <footer>
+            <!-- Footer Start-->
+            <div class="footer-area fix pt-50 background11">
+                <div class="container">
+                    <!-- #region Footer 1 -->
+                    <div class="row d-flex justify-content-between">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="sidebar-widget widget_categories mb-30">
+                                <div class="widget-header position-relative mb-30">
+                                    <h5 class="widget-title mt-5 mb-30 color-white">ỨNG DỤNG</h5>
+                                    @*<div class="letter-background">Mo</div>*@
+                                </div>
+                                <div class="post-block-list post-module-1 post-module-5">
+                                    <ul class="float-left mr-30 font-medium">
+                                        <li class="cat-item cat-item-2"><a href="#">TẢI ỨNG DỤNG MY MOBIFONE</a></li>
+                                        <li class="list-inline-item"><a class="social-icon facebook-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-apple"></i></a></li>
+                                        <li class="list-inline-item"><a class="social-icon twitter-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-android"></i></a></li>
+                                        <li class="list-inline-item"><a class="social-icon twitter-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-microsoft-alt"></i></a></li>
+
+                                        <li class="cat-item cat-item-5"><a href="#">KẾT NỐI VỚI MOBIFONE</a></li>
+                                        <li class="list-inline-item"><a class="social-icon facebook-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-facebook"></i></a></li>
+                                        <li class="list-inline-item"><a class="social-icon facebook-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-youtube"></i></a></li>
+                                        <li class="list-inline-item"><a class="social-icon twitter-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-twitter-alt"></i></a></li>
+                                        <li class="list-inline-item"><a class="social-icon pinterest-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-pinterest"></i></a></li>
+                                        <li class="list-inline-item"><a class="social-icon instagram-icon text-xs-center color-white" target="_blank" href="#"><i class="ti-instagram"></i></a></li>
+
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="sidebar-widget widget_categories mb-30">
+                                <div class="widget-header position-relative mb-30">
+                                    <h5 class="widget-title mt-5 mb-30 color-white">GIỚI THIỆU</h5>
+                                    @*<div class="letter-background">bi</div>*@
+                                </div>
+                                <div class="post-block-list post-module-1 post-module-5">
+                                    <ul class="float-left mr-30 font-medium">
+                                        <li class="cat-item cat-item-2"><a href="#">Giới thiệu MobiFone</a></li>
+                                        <li class="cat-item cat-item-3"><a href="#">Hợp tác MobiFone</a></li>
+                                        <li class="cat-item cat-item-4"><a href="#">Tuyển dụng</a></li>
+                                        <li class="cat-item cat-item-5"><a href="#">Tải Logo</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6">
+                            <div class="sidebar-widget widget_categories mb-30">
+                                <div class="widget-header position-relative mb-30">
+                                    <h5 class="widget-title mt-5 mb-30 color-white">HỖ TRỢ KHÁCH HÀNG</h5>
+                                    @*<div class="letter-background">Fo</div>*@
+                                </div>
+                                <div class="post-block-list post-module-1 post-module-5">
+                                    <ul class="float-left mr-30 font-medium">
+                                        <li class="cat-item cat-item-2"><a href="#">Gửi phản ánh</a></li>
+                                        <li class="cat-item cat-item-3"><a href="#">Câu hỏi thường gặp</a></li>
+                                        <li class="cat-item cat-item-4"><a href="#">Tìm kiếm cửa hàng</a></li>
+                                        <li class="cat-item cat-item-5"><a href="#">Chuyển mạng giữ số</a></li>
+                                        <li class="cat-item cat-item-6"><a href="#">Sitemap</a></li>
+                                        <li class="cat-item cat-item-7"><a href="#">Đăng kí thông tin</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="sidebar-widget widget_newsletter mb-30">
+                                <div class="widget-header position-relative mb-30">
+                                    <h5 class="widget-title mt-5 mb-30 color-white">ĐIỀU KHOẢN BẢO MẬT</h5>
+                                    @*<div class="letter-background">ne</div>*@
+                                </div>
+                                <div class="newsletter">
+                                    <p class="color-white">Điều khoản bảo mật</p>
+                                    <p class="color-white">Bảo mật thông tin</p>
+                                    <div class="footer-form">
+                                        <div id="mc_embed_signup">
+                                            <form target="_blank" action="#" method="get" class="subscribe_form relative mail_part">
+                                                <input type="email" name="email" id="newsletter-form-email" placeholder="Email Address" class="placeholder hide-on-focus" onfocus="this.placeholder = ''" onblur="this.placeholder = ' Email Address '">
+                                                <div class="form-icon">
+                                                    <button type="submit" name="submit" id="newsletter-submit" class="email_icon newsletter-submit button-contactForm">
+                                                        <i class="ti-email color-white"></i>
+                                                    </button>
+                                                </div>
+                                                <div class="mt-10 info"></div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- #endregion -->
+                    <!-- #region Footer 2 -->
+                    <div class="row d-flex justify-content-between" style="border-top: 1px solid #242323;">
+                        <div class="col-lg-3 col-md-6">
+                            <div class="sidebar-widget widget_categories mb-30">
+                                <div class="post-block-list post-module-1 post-module-5">
+                                    <ul class="float-left mr-30 font-medium">
+                                        <li class="cat-item cat-item-2">
+                                            <a href="#">
+                                                <i class="ti-pin-alt"></i>
+                                                Tổng công ty Viễn Thông MobiFone
+                                                Số 01 phố Phạm Văn Bạch, Yên Hòa, Cầu Giấy, Hà Nội.
+                                            </a>
+                                        </li>
+                                        <li class="cat-item cat-item-3"><a href="#"><i class="ti-headphone-alt"></i> (+84-24) 3783 1800</a></li>
+                                        <li class="cat-item cat-item-4"><a href="#"><i class="ti-agenda"></i> (+84-24) 3783 1734</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="sidebar-widget widget_categories mb-30">
+                                <div class="post-block-list post-module-1 post-module-5">
+                                    <ul class="float-left mr-30 font-medium">
+                                        <li class="cat-item cat-item-2"><a href="#"><i class="ti-headphone-alt"></i> Tổng đài</a></li>
+                                        <li class="cat-item cat-item-3"><a href="#"><span style="color:cornflowerblue">9090</span> (200đ/phút)</a></li>
+                                        <li class="cat-item cat-item-4"><a href="#"><span style="color:cornflowerblue">18001090</span> (miễn phí)</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-4 col-md-6">
+                            <div class="sidebar-widget widget_categories mb-30">
+                                <div class="post-block-list post-module-1 post-module-5">
+                                    <ul class="float-left mr-30 font-medium">
+                                        <li class="cat-item cat-item-2"><a href="#">Giấy chứng nhận đăng ký doanh nghiệp: Mã số doanh nghiệp: 0100686209, Đăng ký thay đổi lần thứ 10 ngày 10/03/2021, cấp bởi sở KHĐT Thành phố Hà Nội.</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6">
+                            <div class="sidebar-widget widget_newsletter mb-30">
+                                <div class="newsletter">
+                                    <img class="kiem-dinh" src="https://www.mobifone.vn/assets/source/icons/tham-dinh.png">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- #endregion -->
+                    <!-- #region COPPYRIGHT -->
+                    <div class="footer-bottom-area background11">
+                        <div class="container">
+                            <div class="footer-border pt-30 pb-30">
+                                <div class="row d-flex align-items-center justify-content-between">
+                                    <div class="col-lg-12">
+                                        <div class="footer-copy-right" style="text-align:center">
+                                            <p class="font-medium">© Copyright 2024 - MobiFone.</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- #endregion -->
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- Main Wrap End-->
+    <div class="dark-mark"></div>
+    <!-- Vendor JS-->
+    <script src="~/Assets/Admin/assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/popper.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/bootstrap.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.slicknav.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/owl.carousel.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/slick.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/wow.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/animated.headline.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.magnific-popup.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.ticker.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.vticker-min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.scrollUp.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.nice-select.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.sticky.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/perfect-scrollbar.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/waypoints.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.counterup.min.js"></script>
+    <script src="~/Assets/Admin/assets/js/vendor/jquery.theia.sticky.js"></script>
+    <!-- UltraNews JS -->
+    <script src="~/Assets/Admin/assets/js/main.js"></script>
+
+</body>
+
+</html>
