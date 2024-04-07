@@ -131,6 +131,7 @@
     <Compile Include="Areas\Admin\AdminAreaRegistration.cs" />
     <Compile Include="Areas\Admin\Controllers\BaiVietController.cs" />
     <Compile Include="Areas\Admin\Controllers\ChuDeController.cs" />
+    <Compile Include="Areas\Admin\Controllers\DanhMucController.cs" />
     <Compile Include="Areas\Admin\Controllers\HomeController.cs" />
     <Compile Include="Areas\KhachHang\KhachHangAreaRegistration.cs" />
     <Compile Include="Areas\VangLai\VangLaiAreaRegistration.cs" />
@@ -346,6 +347,7 @@
     <Content Include="Areas\Admin\Views\Home\Index.cshtml" />
     <Content Include="Areas\Admin\Views\BaiViet\BaivietMoi.cshtml" />
     <Content Include="Areas\Admin\Views\BaiViet\XemChiTietBaiViet.cshtml" />
+    <Content Include="Areas\Admin\Views\DanhMuc\DanhMucChuDe_Par.cshtml" />
     <None Include="packages.config" />
   </ItemGroup>
   <PropertyGroup>

@@ -1,40 +1,40 @@
 ﻿use Data_TinTuc_Mobifone
 go
 -- Nhập dữ liệu danh mục
-insert into DanhMuc(TenDanhMuc, SoChuDe) values (N'DỊCH VỤ DI ĐỘNG', 6);
-insert into DanhMuc(TenDanhMuc, SoChuDe) values (N'HỖ TRỢ KHÁCH HÀNG', 5);
-insert into DanhMuc(TenDanhMuc, SoChuDe) values (N'KHUYẾN MẠI', 4);
-insert into DanhMuc(TenDanhMuc, SoChuDe) values (N'TUYỂN DỤNG', 5);
+insert into DanhMuc(TenDanhMuc, SoChuDe, HienThi) values (N'DỊCH VỤ DI ĐỘNG', 6, 0);
+insert into DanhMuc(TenDanhMuc, SoChuDe, HienThi) values (N'HỖ TRỢ KHÁCH HÀNG', 5, 0);
+insert into DanhMuc(TenDanhMuc, SoChuDe, HienThi) values (N'KHUYẾN MẠI', 4, 0);
+insert into DanhMuc(TenDanhMuc, SoChuDe, HienThi) values (N'TUYỂN DỤNG', 5, 0);
 go
 -- nhập dữ liệu chủ đề
 go
 --Dịch vụ di động
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Loại Thuê Bao', 2, 0, 1);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Gói Cước', 0, 0, 1);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Gói Data', 0, 0, 1);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Dịch Vụ', 0, 0, 1);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Chọn Số', 0, 0,  1);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Dịch Vụ Quốc Tế', 0, 0,  1);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Loại Thuê Bao', 2, 0, 1, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Gói Cước', 0, 0, 1, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Gói Data', 0, 0, 1, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Dịch Vụ', 0, 0, 1, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HIenThi) values (N'Chọn Số', 0, 0,  1, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HIenThi) values (N'Dịch Vụ Quốc Tế', 0, 0, 1, 0);
 
 -- Hỗ trợ khách hàng
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Kết Nối Dài Lâu', 0, 0, 2);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Câu Hỏi Thường Gặp', 0, 0, 2);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Gửi Phản Ánh', 0, 0, 2);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Tìm Kiếm Cửa Hàng', 0, 0, 2);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Chuyển Mạng Giữ Số', 0, 0,  2);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Kết Nối Dài Lâu', 0, 0, 2, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Câu Hỏi Thường Gặp', 0, 0, 2, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Gửi Phản Ánh', 0, 0, 2, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Tìm Kiếm Cửa Hàng', 0, 0, 2, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Chuyển Mạng Giữ Số', 0, 0,  2, 0);
 
 -- Khuyễn mại
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Tin Khuyến Mại', 0, 0, 3);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Thông Tin Trúng Thưởng', 0, 0, 3);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Tra Cứu Mã/Giải Thưởng', 0, 0, 3);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Mobifone Shop', 0, 0, 3);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Tin Khuyến Mại', 0, 0, 3, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Thông Tin Trúng Thưởng', 0, 0, 3, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Tra Cứu Mã/Giải Thưởng', 0, 0, 3, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Mobifone Shop', 0, 0, 3, 0);
 
 -- Tuyển dụng
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Nhân Sự', 0, 0,  4);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Kế Toán', 0, 0,  4);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Nhân Viên Bán Hàng', 0, 0,  4);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Nhân Viên Hỗ Trợ', 0, 0,  4);
-insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc) values (N'Giữ Kho', 0, 0,  4);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Nhân Sự', 0, 0, 4, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Kế Toán', 0, 0, 4, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Nhân Viên Bán Hàng', 0, 0, 4, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Nhân Viên Hỗ Trợ', 0, 0, 4, 0);
+insert into ChuDe(TenChuDe, SoBaiViet, LuotXem, MaDanhMuc, HienThi) values (N'Giữ Kho', 0, 0, 4, 0);
 
 -- Nhập dữ liệu quyền
 go
@@ -64,7 +64,7 @@ go
 insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Đăng bài viết sai chủ đề', 'minh');
 insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Bình luận bêu xấu admin', 'minh');
 insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Không hoạt động đóng góp ý kiến cho diễn đàn', 'thang');
-insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Đăng bài viết dùng từ genz, teencode', 'nhi');
+insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Đăng bài viết dùng từ genz, teencode', 'DoanY');
 insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Bình luận ảnh không liên quan đến chủ đề bài viết lập trình c', 'nhung');
 go
 -- Nhập dữ liệu cho bài viết

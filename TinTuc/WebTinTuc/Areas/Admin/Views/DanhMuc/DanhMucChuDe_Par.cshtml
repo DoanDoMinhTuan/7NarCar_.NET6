@@ -1,0 +1,19 @@
+﻿@using WebTinTuc.Models
+@model IEnumerable<DanhMuc>
+
+@foreach (var item in Model)
+{
+    <li class="menu-item-has-children">
+
+        <a href='#'>@item.TenDanhMuc</a>
+        <ul class="sub-menu">
+            @foreach (var chuDe in item.ChuDes)
+            {
+                if (item.MaDanhMuc == chuDe.MaDanhMuc)
+                {
+                    <li><a href='#'>@chuDe.TenChuDe</a></li>
+                }
+            }
+        </ul>
+    </li>
+}

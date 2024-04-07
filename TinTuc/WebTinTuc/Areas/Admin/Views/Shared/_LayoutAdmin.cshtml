@@ -1,4 +1,5 @@
-﻿
+﻿@using WebTinTuc.Models
+
 @{
     Layout = null;
 }
@@ -247,6 +248,20 @@
                                             </li>*@
                                         <li><a href='/Admin/Home/Index'>Trang chủ</a></li>
                                         <li><a href='/Admin/BaiViet/BaivietMoi'>Bài Viết Mới</a></li>
+                                        @Html.Action("DanhMucChuDe_Par", "DanhMuc")
+                                        @*<li class="menu-item-has-children">
+                                            <a href='shop-category.htm'>Shop</a>
+                                            <ul class="sub-menu">
+                                                <li><a href='shop-cart.htm'>Cart</a></li>
+                                                <li><a href='shop-checkout.htm'>Checkout</a></li>
+                                                <li><a href='shop-account.htm'>My Account</a></li>
+                                                <li><a href='shop-wishlist.htm'>Wishlist</a></li>
+                                                <li><a href='shop-compare.htm'>Compare</a></li>
+                                                <li><a href='shop-order.htm'>Order completed</a></li>
+                                                <li><a href='shop-product-detail.htm'>Product details</a></li>
+                                                <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
+                                            </ul>
+                                        </li>
                                         <li class="menu-item-has-children">
                                             <a href='shop-category.htm'>Shop</a>
                                             <ul class="sub-menu">
@@ -260,34 +275,47 @@
                                                 <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
                                             </ul>
                                         </li>
-                                        <li><a href='about.htm'>About</a></li>
                                         <li class="menu-item-has-children">
-                                            <a href='category.htm'>Category</a>
+                                            <a href='shop-category.htm'>Shop</a>
                                             <ul class="sub-menu">
-                                                <li><a href='category.htm'>List</a></li>
-                                                <li><a href='category-grid.htm'>Grid</a></li>
-                                                <li><a href='category-metro.htm'>Metro</a></li>
-                                                <li><a href='category-big.htm'>Big</a></li>
+                                                <li><a href='shop-cart.htm'>Cart</a></li>
+                                                <li><a href='shop-checkout.htm'>Checkout</a></li>
+                                                <li><a href='shop-account.htm'>My Account</a></li>
+                                                <li><a href='shop-wishlist.htm'>Wishlist</a></li>
+                                                <li><a href='shop-compare.htm'>Compare</a></li>
+                                                <li><a href='shop-order.htm'>Order completed</a></li>
+                                                <li><a href='shop-product-detail.htm'>Product details</a></li>
+                                                <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
                                             </ul>
-                                        </li>
-                                        <li class="menu-item-has-children">
-                                            <a href='single.htm'>Posts</a>
-                                            <ul class="sub-menu">
-                                                <li><a href='single.htm'>Layout 1</a></li>
-                                                <li><a href='single-2.htm'>Layout 2</a></li>
-                                                <li><a href='single-3.htm'>Layout 3</a></li>
-                                            </ul>
-                                        </li>
-                                        <li class="menu-item-has-children">
-                                            <a href="#">Pages</a>
-                                            <ul class="sub-menu">
-                                                <li><a href='404.htm'>404</a></li>
-                                                <li><a href='author.htm'>Author</a></li>
-                                                <li><a href='search.htm'>Search</a></li>
-                                                <li><a href='login.htm'>Login</a></li>
-                                                <li><a href='signup.htm'>Signup</a></li>
-                                            </ul>
-                                        </li>
+                                        </li>*@
+                                        @*<li><a href='about.htm'>About</a></li>
+                                            <li class="menu-item-has-children">
+                                                <a href='category.htm'>Category</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href='category.htm'>List</a></li>
+                                                    <li><a href='category-grid.htm'>Grid</a></li>
+                                                    <li><a href='category-metro.htm'>Metro</a></li>
+                                                    <li><a href='category-big.htm'>Big</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item-has-children">
+                                                <a href='single.htm'>Posts</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href='single.htm'>Layout 1</a></li>
+                                                    <li><a href='single-2.htm'>Layout 2</a></li>
+                                                    <li><a href='single-3.htm'>Layout 3</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item-has-children">
+                                                <a href="#">Pages</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href='404.htm'>404</a></li>
+                                                    <li><a href='author.htm'>Author</a></li>
+                                                    <li><a href='search.htm'>Search</a></li>
+                                                    <li><a href='login.htm'>Login</a></li>
+                                                    <li><a href='signup.htm'>Signup</a></li>
+                                                </ul>
+                                            </li>*@
                                         <li><a href='contact.htm'>Contact</a></li>
                                     </ul>
                                 </nav>

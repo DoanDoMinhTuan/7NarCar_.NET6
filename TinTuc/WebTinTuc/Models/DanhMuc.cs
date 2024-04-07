@@ -22,6 +22,9 @@ namespace WebTinTuc.Models
         [StringLength(100)]
         public string TenDanhMuc { get; set; }
 
+        public Boolean? HienThi { get; set; }
+
+
         public int? SoChuDe { get; set; }
 
         [System.Diagnostics.CodeAnalysis.SuppressMessage("Microsoft.Usage", "CA2227:CollectionPropertiesShouldBeReadOnly")]

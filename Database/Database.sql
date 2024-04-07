@@ -7,6 +7,7 @@ create table DanhMuc
 	MaDanhMuc int identity(1,1) primary key,
 	TenDanhMuc nvarchar(100) not null,
 	SoChuDe int default(0),
+	HienThi bit default(1), -- 1: true/ 0: false
 )
 go
 create table ChuDe
@@ -16,6 +17,7 @@ create table ChuDe
 	SoBaiViet int default(0),
 	LuotXem int default(0),
 	MaDanhMuc int,
+	HienThi bit default(0), -- 1: true/ 0: false
 
 	Foreign key(MaDanhMuc) references DanhMuc(MaDanhMuc),
 )
