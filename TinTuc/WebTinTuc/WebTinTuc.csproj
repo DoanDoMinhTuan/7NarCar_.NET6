@@ -131,8 +131,10 @@
     <Compile Include="Areas\Admin\AdminAreaRegistration.cs" />
     <Compile Include="Areas\Admin\Controllers\BaiVietController.cs" />
     <Compile Include="Areas\Admin\Controllers\ChuDeController.cs" />
+    <Compile Include="Areas\Admin\Controllers\DangNhapController.cs" />
     <Compile Include="Areas\Admin\Controllers\DanhMucController.cs" />
     <Compile Include="Areas\Admin\Controllers\HomeController.cs" />
+    <Compile Include="Areas\Admin\Controllers\ThongTinController.cs" />
     <Compile Include="Areas\KhachHang\KhachHangAreaRegistration.cs" />
     <Compile Include="Areas\VangLai\VangLaiAreaRegistration.cs" />
     <Compile Include="Global.asax.cs">
@@ -300,7 +302,6 @@
     </Content>
   </ItemGroup>
   <ItemGroup>
-    <Folder Include="Areas\Admin\Views\ChuDe\" />
     <Folder Include="Areas\KhachHang\Controllers\" />
     <Folder Include="Areas\KhachHang\Views\Shared\" />
     <Folder Include="Areas\VangLai\Controllers\" />
@@ -348,6 +349,10 @@
     <Content Include="Areas\Admin\Views\BaiViet\BaivietMoi.cshtml" />
     <Content Include="Areas\Admin\Views\BaiViet\XemChiTietBaiViet.cshtml" />
     <Content Include="Areas\Admin\Views\DanhMuc\DanhMucChuDe_Par.cshtml" />
+    <Content Include="Areas\Admin\Views\DangNhap\TrangDangNhap.cshtml" />
+    <Content Include="Areas\Admin\Views\ThongTin\GioiThieu.cshtml" />
+    <Content Include="Areas\Admin\Views\ThongTin\LienHe.cshtml" />
+    <Content Include="Areas\Admin\Views\ChuDe\BaiVietMoiTheoChuDe.cshtml" />
     <None Include="packages.config" />
   </ItemGroup>
   <PropertyGroup>

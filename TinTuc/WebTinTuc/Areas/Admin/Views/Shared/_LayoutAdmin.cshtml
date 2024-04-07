@@ -171,7 +171,14 @@
                             </div>
                             <div id="datetime" class="d-inline-block">
                                 <ul>
-                                    <li><span class="font-small">Xin chào!</span></li>
+                                    @if (Session["TaiKhoan"] != null)
+                                    {
+                                        <li><span class="font-small">Quyền quảng trị!</span></li>
+                                    }
+                                    else
+                                    {
+                                        <li><span class="font-small">Xin chào!</span></li>
+                                    }
                                     @*<li><span class="font-small"><i class="ti-calendar mr-5"></i></span></li>*@
                                     <li>
                                         @*<a class="active" href="#"><span class="font-small"><i class="ti-book mr-5"></i>Tin tức mới.</span></a>*@
@@ -187,20 +194,45 @@
                                 <li class="list-inline-item"><a class="social-icon instagram-icon text-xs-center" target="_blank" href="#"><i class="ti-instagram"></i></a></li>
                             </ul>
                             <div class="vline-space d-inline-block"></div>
-                            <div class="user-account d-inline-block font-small">
-                                <a class="dropdown-toggle" href="#" role="button" id="userMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                    <i class="ti-user"></i>
-                                    <span>Đăng nhập</span>
-                                </a>
-                                <div id="userMenuDropdow" class="dropdown-menu dropdown-menu-right" aria-labelledby="userMenu">
-                                    <a class="dropdown-item" href="#"><i class="ti-pencil-alt"></i>Edit Profile</a>
-                                    <a class="dropdown-item" href="#"><i class="ti-settings"></i>Account Settings</a>
-                                    <a class="dropdown-item" href="#"><i class="ti-stats-up"></i>Your Dashboard</a>
-                                    <a class="dropdown-item" href="#"><i class="ti-heart"></i>Your Favorites</a>
-                                    <div class="dropdown-divider"></div>
-                                    <a class='dropdown-item' href='login.htm'><i class="ti-share"></i>Logout</a>
+                            <!-- #region Đăng nhập -->
+                            @if (Session["TaiKhoan"] == null)
+                            {
+                                <div class="user-account d-inline-block font-small">
+                                    <a class="dropdown-toggle" href="#" role="button" id="userMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        <i class="ti-user"></i>
+                                        <span>Đăng nhập</span>
+                                    </a>
+                                    <div id="userMenuDropdow" class="dropdown-menu dropdown-menu-right" aria-labelledby="userMenu">
+                                        <a class="dropdown-item" href="/Admin/DangNhap/TrangDangNhap"><i class="ti-user"></i>Đăng Nhập</a>
+                                        <a class="dropdown-item" href="#"><i class="ti-pencil-alt"></i>Đăng Ký</a>
+                                        @*<a class="dropdown-item" href="#"><i class="ti-settings"></i>Account Settings</a>
+                                            <a class="dropdown-item" href="#"><i class="ti-stats-up"></i>Your Dashboard</a>
+                                            <a class="dropdown-item" href="#"><i class="ti-heart"></i>Your Favorites</a>
+                                            <div class="dropdown-divider"></div>
+                                            <a class='dropdown-item' href='login.htm'><i class="ti-share"></i>Logout</a>*@
+                                    </div>
                                 </div>
-                            </div>
+                            }
+                            else if (Session["TaiKhoan"] != null)
+                            {
+                                NguoiDung tk = (NguoiDung)Session["TaiKhoan"];
+                                <div class="user-account d-inline-block font-small">
+                                    <a class="dropdown-toggle" href="#" role="button" id="userMenu" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                        <i class="ti-user"></i>
+                                        <span>Xin chào: @tk.Ho @tk.Ten</span>
+                                    </a>
+                                    <div id="userMenuDropdow" class="dropdown-menu dropdown-menu-right" aria-labelledby="userMenu">
+                                        <a class="dropdown-item" href="#"><i class="ti-pencil-alt"></i>Cập nhật thông tin</a>
+                                        <a class="dropdown-item" href="#"><i class="ti-settings"></i>Đổi mật khẩu</a>
+                                        @*<a class="dropdown-item" href="#"><i class="ti-stats-up"></i>Your Dashboard</a>*@
+                                        @*<a class="dropdown-item" href="#"><i class="ti-heart"></i>Your Favorites</a>*@
+                                        <div class="dropdown-divider"></div>
+                                        <a class='dropdown-item' href='/Admin/DangNhap/DangXuat'><i class="ti-share"></i>Đăng xuất</a>
+                                    </div>
+                                </div>
+                            }
+                            <!-- #endregion -->
+
                         </div>
                     </div>
                 </div>
@@ -250,44 +282,44 @@
                                         <li><a href='/Admin/BaiViet/BaivietMoi'>Bài Viết Mới</a></li>
                                         @Html.Action("DanhMucChuDe_Par", "DanhMuc")
                                         @*<li class="menu-item-has-children">
-                                            <a href='shop-category.htm'>Shop</a>
-                                            <ul class="sub-menu">
-                                                <li><a href='shop-cart.htm'>Cart</a></li>
-                                                <li><a href='shop-checkout.htm'>Checkout</a></li>
-                                                <li><a href='shop-account.htm'>My Account</a></li>
-                                                <li><a href='shop-wishlist.htm'>Wishlist</a></li>
-                                                <li><a href='shop-compare.htm'>Compare</a></li>
-                                                <li><a href='shop-order.htm'>Order completed</a></li>
-                                                <li><a href='shop-product-detail.htm'>Product details</a></li>
-                                                <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
-                                            </ul>
-                                        </li>
-                                        <li class="menu-item-has-children">
-                                            <a href='shop-category.htm'>Shop</a>
-                                            <ul class="sub-menu">
-                                                <li><a href='shop-cart.htm'>Cart</a></li>
-                                                <li><a href='shop-checkout.htm'>Checkout</a></li>
-                                                <li><a href='shop-account.htm'>My Account</a></li>
-                                                <li><a href='shop-wishlist.htm'>Wishlist</a></li>
-                                                <li><a href='shop-compare.htm'>Compare</a></li>
-                                                <li><a href='shop-order.htm'>Order completed</a></li>
-                                                <li><a href='shop-product-detail.htm'>Product details</a></li>
-                                                <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
-                                            </ul>
-                                        </li>
-                                        <li class="menu-item-has-children">
-                                            <a href='shop-category.htm'>Shop</a>
-                                            <ul class="sub-menu">
-                                                <li><a href='shop-cart.htm'>Cart</a></li>
-                                                <li><a href='shop-checkout.htm'>Checkout</a></li>
-                                                <li><a href='shop-account.htm'>My Account</a></li>
-                                                <li><a href='shop-wishlist.htm'>Wishlist</a></li>
-                                                <li><a href='shop-compare.htm'>Compare</a></li>
-                                                <li><a href='shop-order.htm'>Order completed</a></li>
-                                                <li><a href='shop-product-detail.htm'>Product details</a></li>
-                                                <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
-                                            </ul>
-                                        </li>*@
+                                                <a href='shop-category.htm'>Shop</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href='shop-cart.htm'>Cart</a></li>
+                                                    <li><a href='shop-checkout.htm'>Checkout</a></li>
+                                                    <li><a href='shop-account.htm'>My Account</a></li>
+                                                    <li><a href='shop-wishlist.htm'>Wishlist</a></li>
+                                                    <li><a href='shop-compare.htm'>Compare</a></li>
+                                                    <li><a href='shop-order.htm'>Order completed</a></li>
+                                                    <li><a href='shop-product-detail.htm'>Product details</a></li>
+                                                    <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item-has-children">
+                                                <a href='shop-category.htm'>Shop</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href='shop-cart.htm'>Cart</a></li>
+                                                    <li><a href='shop-checkout.htm'>Checkout</a></li>
+                                                    <li><a href='shop-account.htm'>My Account</a></li>
+                                                    <li><a href='shop-wishlist.htm'>Wishlist</a></li>
+                                                    <li><a href='shop-compare.htm'>Compare</a></li>
+                                                    <li><a href='shop-order.htm'>Order completed</a></li>
+                                                    <li><a href='shop-product-detail.htm'>Product details</a></li>
+                                                    <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="menu-item-has-children">
+                                                <a href='shop-category.htm'>Shop</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href='shop-cart.htm'>Cart</a></li>
+                                                    <li><a href='shop-checkout.htm'>Checkout</a></li>
+                                                    <li><a href='shop-account.htm'>My Account</a></li>
+                                                    <li><a href='shop-wishlist.htm'>Wishlist</a></li>
+                                                    <li><a href='shop-compare.htm'>Compare</a></li>
+                                                    <li><a href='shop-order.htm'>Order completed</a></li>
+                                                    <li><a href='shop-product-detail.htm'>Product details</a></li>
+                                                    <li><a href='shop-product-detail-full.htm'>Product details full</a></li>
+                                                </ul>
+                                            </li>*@
                                         @*<li><a href='about.htm'>About</a></li>
                                             <li class="menu-item-has-children">
                                                 <a href='category.htm'>Category</a>
@@ -316,7 +348,28 @@
                                                     <li><a href='signup.htm'>Signup</a></li>
                                                 </ul>
                                             </li>*@
-                                        <li><a href='contact.htm'>Contact</a></li>
+                                        <li><a href='/Admin/ThongTin/GioiThieu'>Giới Thiệu</a></li>
+                                        <li><a href='/Admin/ThongTin/LienHe'>Liên Hệ</a></li>
+                                        <!-- #region Quản Trị -->
+                                        @if (Session["TaiKhoan"] != null)
+                                        {
+                                            NguoiDung tk = (NguoiDung)Session["TaiKhoan"];
+                                            if (tk.MaQuyen == 1) // admin
+                                            {
+                                                <li class="menu-item-has-children">
+                                                    <a href='shop-category.htm'>Quản Trị</a>
+                                                    <ul class="sub-menu">
+                                                        <li><a href='#'>Quản Lý Người Dùng</a></li>
+                                                        <li><a href='#'>Quản Lý Danh Mục</a></li>
+                                                        <li><a href='#'>Quản Lý Chủ Đề</a></li>
+                                                        <li><a href='#'>Báo Cáo</a></li>
+                                                        <li><a href='#'>Duyệ Bài</a></li>
+
+                                                    </ul>
+                                                </li>
+                                            }
+                                        }
+                                        <!-- #endregion -->
                                     </ul>
                                 </nav>
                             </div>

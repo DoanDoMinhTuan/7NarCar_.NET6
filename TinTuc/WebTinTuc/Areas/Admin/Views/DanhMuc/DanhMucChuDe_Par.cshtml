@@ -9,9 +9,9 @@
         <ul class="sub-menu">
             @foreach (var chuDe in item.ChuDes)
             {
-                if (item.MaDanhMuc == chuDe.MaDanhMuc)
+                if (item.MaDanhMuc == chuDe.MaDanhMuc && chuDe.HienThi == true)
                 {
-                    <li><a href='#'>@chuDe.TenChuDe</a></li>
+                    <li><a href='/Admin/ChuDe/BaiVietMoiTheoChuDe?iMaChuDe=@chuDe.MaChuDe'>@chuDe.TenChuDe</a></li>
                 }
             }
         </ul>

@@ -1,0 +1,103 @@
+﻿
+@{
+    ViewBag.Title = "Liên Hệ";
+    Layout = "~/Areas/Admin/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<main class="position-relative">
+    <!--Search Form-->
+    <div class="main-search-form transition-02s">
+        <div class="container">
+            <div class="pt-50 pb-50 main-search-form-cover">
+                <div class="row mb-20">
+                    <div class="col-12">
+                        <form action="#" method="get" class="search-form position-relative">
+                            <div class="search-form-icon"><i class="ti-search"></i></div>
+                            <label>
+                                <input type="text" class="search_field" placeholder="Enter keywords for search..." value="" name="s">
+                            </label>
+                            <div class="search-switch">
+                                <ul class="list-inline">
+                                    <li class="list-inline-item"><a href="#" class="active">Articles</a></li>
+                                    <li class="list-inline-item"><a href="#">Authors</a></li>
+                                </ul>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 font-small suggested-area">
+                        <p class="d-inline font-small suggested"><strong>Suggested:</strong></p>
+                        <ul class="list-inline d-inline-block">
+                            <li class="list-inline-item"><a href="#">Covid-19</a></li>
+                            <li class="list-inline-item"><a href="#">Health</a></li>
+                            <li class="list-inline-item"><a href="#">WFH</a></li>
+                            <li class="list-inline-item"><a href="#">UltraNet</a></li>
+                            <li class="list-inline-item"><a href="#">Hospital</a></li>
+                            <li class="list-inline-item"><a href="#">Policies</a></li>
+                            <li class="list-inline-item"><a href="#">Energy</a></li>
+                            <li class="list-inline-item"><a href="#">Business</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--main content-->
+    <div class="main_content sidebar_right mt-100 mb-100">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 col-sm-12">
+                    <h3 class="mb-30">Liên Hệ</h3>
+                    <p>
+                        <strong>Đại chỉ:</strong> Tổng công ty Viễn Thông MobiFone Số 01 phố Phạm Văn Bạch, Yên Hòa, Cầu Giấy, Hà Nội. <br>
+                        <strong>Phone:</strong> (+84-24) 3783 1800
+                    </p>
+                </div>
+                <div class="col-md-4 col-sm-12">
+                    <h3 class="mb-30">Hỗ Trợ Khách Hàng 24/7</h3>
+                    <p>Luôn luôn hỗ trợ khách hàng mọi lúc mọi nơi</p>
+                </div>
+                <div class="col-md-4 col-sm-12">
+                    <h3 class="mb-30">Đóng Góp ý Kiến Khách Hàng</h3>
+                    <p>Luôn luôn lắng nghe và thay đổi để phù hợp với nhu cầu từng khách hàng</p>
+                    @*<p>Please send request details to email event@ultranews.com</p>*@
+                </div>
+            </div>
+            <div class="bt-1 border-color-1 mt-30 mb-30"></div>
+            <div class="row">
+                <div class="col-lg-6 col-md-12">
+                    <h1 class="mb-30">Gửi Thông Tin Yêu Cầu Đối Tác Làm Ăn</h1>
+                    <form class="form-contact comment_form" action="#" id="commentForm">
+                        <div class="row">
+                            <div class="col-sm-6">
+                                <div class="form-group">
+                                    <input class="form-control" name="name" id="name" type="text" placeholder="Name">
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="form-group">
+                                    <input class="form-control" name="email" id="email" type="email" placeholder="Email">
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <input class="form-control" name="website" id="website" type="text" placeholder="Phone">
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <textarea class="form-control w-100" name="comment" id="comment" cols="30" rows="9" placeholder="Message"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="button button-contactForm">Gửi</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-lg-6 col-md-12"><img src="assets/imgs/marginalia-productive-work.png" alt=""></div>
+            </div>
+        </div>
+    </div>
+</main>

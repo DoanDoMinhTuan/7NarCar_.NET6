@@ -21,7 +21,7 @@ namespace WebTinTuc.Areas.Admin.Controllers
         // Chủ đề theo danh mục
         public ActionResult DanhMucChuDe_Par()
         {
-            var danhMuc = db.DanhMucs.ToList();
+            var danhMuc = db.DanhMucs.Where(n=>n.HienThi == true).ToList();
             return PartialView(danhMuc);
         }
     }
