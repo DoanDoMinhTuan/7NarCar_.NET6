@@ -46,20 +46,20 @@ insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai,
 values ('admin', '123456', N'Ban Quản', N'Trị', 0, '02/05/1999', 0, default, 0, 0, 1);
 insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
 values ('quantri', '123456', N'Quản', N'Trị', 0, '02/01/1995', 0, default, 0, 0, 1);
-insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
-values ('DoanY', '123456', N'Đoàn', N'Ý', 0, '09/12/2000', 0, default, 0, 0, 1);
 
 -- Người dùng thành viên
 insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
-values ('thang', 'thang', N'Cao', N'Thắng', 0, '07/07/2000', 0,default, 0, 0, 2);
+values ('DoanY', '123456', N'Đoàn', N'Ý', 0, '07/07/2000', 0,default, 0, 0, 2);
 insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
-values ('nhung', 'nhung', N'Thùy', N'Nhung', 1, '12/11/1995', 0,default, 0, 0, 2);
+values ('thang', '123456', N'Cao', N'Thắng', 0, '07/07/2000', 0,default, 0, 0, 2);
 insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
-values ('trang', 'trang', N'Kiều', N'Trang', 1, '12/12/1982', 0,default, 0, 0, 2);
+values ('nhung', '123456', N'Thùy', N'Nhung', 1, '12/11/1995', 0,default, 0, 0, 2);
 insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
-values ('AnhThang', 'AnhThang', N'Anh', N'Thắng', 0, '11/11/1979', 0,default, 0, 0, 2);
+values ('trang', '123456', N'Kiều', N'Trang', 1, '12/12/1982', 0,default, 0, 0, 2);
 insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
-values ('minh', 'minh', N'Trần Ngọc', N'Minh', 0, '05/05/1992', 0,default, 0, 0, 2);
+values ('AnhThang', '123456', N'Anh', N'Thắng', 0, '11/11/1979', 0,default, 0, 0, 2);
+insert into NguoiDung(TaiKhoan, MatKhau, Ho, Ten, GioiTinh, NgaySinh, TrangThai, HinhAnh, DiemThanhTich, SoBaiViet, MaQuyen) 
+values ('minh', '123456', N'Trần Ngọc', N'Minh', 0, '05/05/1992', 0,default, 0, 0, 2);
 go
 insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Đăng bài viết sai chủ đề', 'minh');
 insert into ViPham(NoiDungViPham, TaiKhoan) values (N'Bình luận bêu xấu admin', 'minh');
