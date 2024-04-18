@@ -7,12 +7,12 @@ namespace WebNews.Models
     {
         public Quyen()
         {
-            CanBos = new HashSet<CanBo>();
+            NguoiDungs = new HashSet<NguoiDung>();
         }
 
-        public string MaQuyen { get; set; } = null!;
+        public int MaQuyen { get; set; }
         public string TenQuyen { get; set; } = null!;
 
-        public virtual ICollection<CanBo> CanBos { get; set; }
+        public virtual ICollection<NguoiDung> NguoiDungs { get; set; }
     }
 }

@@ -5,15 +5,17 @@ namespace WebNews.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly Database_QuanLyLuanVanContext _context;
+        private readonly Data_TinTuc_MobifoneContext _context;
 
-        public HomeController(Database_QuanLyLuanVanContext context)
+        public HomeController(Data_TinTuc_MobifoneContext context)
         {
             _context = context;
         }
 
         public IActionResult Index()
         {
+            // Hiển thị danh sách bài viết
+            //var listBaiViet = _context.Ba
             return View();
         }
     }

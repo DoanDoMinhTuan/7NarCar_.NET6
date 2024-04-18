@@ -1,7 +1,14 @@
+using Microsoft.EntityFrameworkCore;
+using WebNews.Models;
+//using WebNews.Models;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddDbContext<Data_TinTuc_MobifoneContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 var app = builder.Build();
 
