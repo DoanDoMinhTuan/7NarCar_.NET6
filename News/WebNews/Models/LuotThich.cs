@@ -9,7 +9,7 @@ namespace WebNews.Models
         public string TaiKhoan { get; set; } = null!;
         public DateTime? NgayThich { get; set; }
 
-        public virtual BaiViet MaBaiVietNavigation { get; set; } = null!;
-        public virtual NguoiDung TaiKhoanNavigation { get; set; } = null!;
+        public virtual BaiViet BaiViet { get; set; } = null!;
+        public virtual NguoiDung NguoiDung { get; set; } = null!;
     }
 }

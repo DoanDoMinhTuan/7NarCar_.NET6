@@ -5,13 +5,13 @@ using Microsoft.EntityFrameworkCore.Metadata;
 
 namespace WebNews.Models
 {
-    public partial class Data_TinTuc_MobifoneContext : DbContext
+    public partial class Data_NewsContext : DbContext
     {
-        public Data_TinTuc_MobifoneContext()
+        public Data_NewsContext()
         {
         }
 
-        public Data_TinTuc_MobifoneContext(DbContextOptions<Data_TinTuc_MobifoneContext> options)
+        public Data_NewsContext(DbContextOptions<Data_NewsContext> options)
             : base(options)
         {
         }
@@ -30,7 +30,7 @@ namespace WebNews.Models
             if (!optionsBuilder.IsConfigured)
             {
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see http://go.microsoft.com/fwlink/?LinkId=723263.
-                optionsBuilder.UseSqlServer("Data Source=PHANDINH\\SQLEXPRESS;Initial Catalog=Data_TinTuc_Mobifone;Integrated Security=True;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False");
+                optionsBuilder.UseSqlServer("Data Source=PHANDINH\\SQLEXPRESS;Initial Catalog=Data_News;Integrated Security=True;Connect Timeout=30;Encrypt=False;Trust Server Certificate=False;Application Intent=ReadWrite;Multi Subnet Failover=False");
             }
         }
 
@@ -39,7 +39,7 @@ namespace WebNews.Models
             modelBuilder.Entity<BaiViet>(entity =>
             {
                 entity.HasKey(e => e.MaBaiViet)
-                    .HasName("PK__BaiViet__AEDD5647D28A0751");
+                    .HasName("PK__BaiViet__AEDD56475AB99EF6");
 
                 entity.ToTable("BaiViet");
 
@@ -66,18 +66,18 @@ namespace WebNews.Models
                 entity.HasOne(d => d.ChuDe)
                     .WithMany(p => p.BaiViets)
                     .HasForeignKey(d => d.MaChuDe)
-                    .HasConstraintName("FK__BaiViet__MaChuDe__2B3F6F97");
+                    .HasConstraintName("FK__BaiViet__MaChuDe__29572725");
 
                 entity.HasOne(d => d.NguoiDung)
                     .WithMany(p => p.BaiViets)
                     .HasForeignKey(d => d.TaiKhoan)
-                    .HasConstraintName("FK__BaiViet__TaiKhoa__2C3393D0");
+                    .HasConstraintName("FK__BaiViet__TaiKhoa__2A4B4B5E");
             });
 
             modelBuilder.Entity<BinhLuan>(entity =>
             {
                 entity.HasKey(e => e.MaBinhLuan)
-                    .HasName("PK__BinhLuan__87CB66A0349F96B6");
+                    .HasName("PK__BinhLuan__87CB66A0B503C4E5");
 
                 entity.ToTable("BinhLuan");
 
@@ -89,49 +89,53 @@ namespace WebNews.Models
                     .HasMaxLength(50)
                     .IsUnicode(false);
 
-                entity.HasOne(d => d.MaBaiVietNavigation)
+                entity.HasOne(d => d.BaiViet)
                     .WithMany(p => p.BinhLuans)
                     .HasForeignKey(d => d.MaBaiViet)
                     .OnDelete(DeleteBehavior.Cascade)
-                    .HasConstraintName("FK__BinhLuan__MaBaiV__300424B4");
+                    .HasConstraintName("FK__BinhLuan__MaBaiV__2E1BDC42");
 
-                entity.HasOne(d => d.TaiKhoanNavigation)
+                entity.HasOne(d => d.NguoiDung)
                     .WithMany(p => p.BinhLuans)
                     .HasForeignKey(d => d.TaiKhoan)
-                    .HasConstraintName("FK__BinhLuan__TaiKho__30F848ED");
+                    .HasConstraintName("FK__BinhLuan__TaiKho__2F10007B");
             });
 
             modelBuilder.Entity<ChuDe>(entity =>
             {
                 entity.HasKey(e => e.MaChuDe)
-                    .HasName("PK__ChuDe__358545115495D964");
+                    .HasName("PK__ChuDe__358545112CE493DE");
 
                 entity.ToTable("ChuDe");
 
-                entity.Property(e => e.HienThi).HasDefaultValueSql("((0))");
+                entity.Property(e => e.DuongDan)
+                    .HasMaxLength(200)
+                    .IsUnicode(false);
+
+                entity.Property(e => e.HienThi).HasDefaultValueSql("((1))");
 
                 entity.Property(e => e.LuotXem).HasDefaultValueSql("((0))");
-
-                entity.Property(e => e.SoBaiViet).HasDefaultValueSql("((0))");
 
                 entity.Property(e => e.TenChuDe).HasMaxLength(100);
 
                 entity.HasOne(d => d.DanhMuc)
                     .WithMany(p => p.ChuDes)
                     .HasForeignKey(d => d.MaDanhMuc)
-                    .HasConstraintName("FK__ChuDe__MaDanhMuc__173876EA");
+                    .HasConstraintName("FK__ChuDe__MaDanhMuc__15502E78");
             });
 
             modelBuilder.Entity<DanhMuc>(entity =>
             {
                 entity.HasKey(e => e.MaDanhMuc)
-                    .HasName("PK__DanhMuc__B37508872BA4AC92");
+                    .HasName("PK__DanhMuc__B3750887288C4E12");
 
                 entity.ToTable("DanhMuc");
 
-                entity.Property(e => e.HienThi).HasDefaultValueSql("((1))");
+                entity.Property(e => e.DuongDan)
+                    .HasMaxLength(200)
+                    .IsUnicode(false);
 
-                entity.Property(e => e.SoChuDe).HasDefaultValueSql("((0))");
+                entity.Property(e => e.HienThi).HasDefaultValueSql("((1))");
 
                 entity.Property(e => e.TenDanhMuc).HasMaxLength(100);
             });
@@ -139,7 +143,7 @@ namespace WebNews.Models
             modelBuilder.Entity<LuotThich>(entity =>
             {
                 entity.HasKey(e => new { e.MaBaiViet, e.TaiKhoan })
-                    .HasName("PK__LuotThic__A386DA3817DD2C7C");
+                    .HasName("PK__LuotThic__A386DA38670C194D");
 
                 entity.ToTable("LuotThich");
 
@@ -151,22 +155,22 @@ namespace WebNews.Models
                     .HasColumnType("datetime")
                     .HasDefaultValueSql("(getdate())");
 
-                entity.HasOne(d => d.MaBaiVietNavigation)
+                entity.HasOne(d => d.BaiViet)
                     .WithMany(p => p.LuotThiches)
                     .HasForeignKey(d => d.MaBaiViet)
-                    .HasConstraintName("FK__LuotThich__MaBai__34C8D9D1");
+                    .HasConstraintName("FK__LuotThich__MaBai__32E0915F");
 
-                entity.HasOne(d => d.TaiKhoanNavigation)
+                entity.HasOne(d => d.NguoiDung)
                     .WithMany(p => p.LuotThiches)
                     .HasForeignKey(d => d.TaiKhoan)
                     .OnDelete(DeleteBehavior.ClientSetNull)
-                    .HasConstraintName("FK__LuotThich__TaiKh__35BCFE0A");
+                    .HasConstraintName("FK__LuotThich__TaiKh__33D4B598");
             });
 
             modelBuilder.Entity<NguoiDung>(entity =>
             {
                 entity.HasKey(e => e.TaiKhoan)
-                    .HasName("PK__NguoiDun__D5B8C7F1C738146C");
+                    .HasName("PK__NguoiDun__D5B8C7F139E21BDD");
 
                 entity.ToTable("NguoiDung");
 
@@ -196,16 +200,16 @@ namespace WebNews.Models
 
                 entity.Property(e => e.TrangThai).HasDefaultValueSql("((0))");
 
-                entity.HasOne(d => d.MaQuyenNavigation)
+                entity.HasOne(d => d.Quyen)
                     .WithMany(p => p.NguoiDungs)
                     .HasForeignKey(d => d.MaQuyen)
-                    .HasConstraintName("FK__NguoiDung__MaQuy__20C1E124");
+                    .HasConstraintName("FK__NguoiDung__MaQuy__1ED998B2");
             });
 
             modelBuilder.Entity<Quyen>(entity =>
             {
                 entity.HasKey(e => e.MaQuyen)
-                    .HasName("PK__Quyen__1D4B7ED4253348ED");
+                    .HasName("PK__Quyen__1D4B7ED4DEC78E57");
 
                 entity.ToTable("Quyen");
 
@@ -215,7 +219,7 @@ namespace WebNews.Models
             modelBuilder.Entity<ViPham>(entity =>
             {
                 entity.HasKey(e => e.MaViPham)
-                    .HasName("PK__ViPham__F1921D8978314B22");
+                    .HasName("PK__ViPham__F1921D89016037C3");
 
                 entity.ToTable("ViPham");
 
@@ -225,10 +229,10 @@ namespace WebNews.Models
                     .HasMaxLength(50)
                     .IsUnicode(false);
 
-                entity.HasOne(d => d.TaiKhoanNavigation)
+                entity.HasOne(d => d.NguoiDung)
                     .WithMany(p => p.ViPhams)
                     .HasForeignKey(d => d.TaiKhoan)
-                    .HasConstraintName("FK__ViPham__TaiKhoan__239E4DCF");
+                    .HasConstraintName("FK__ViPham__TaiKhoan__21B6055D");
             });
 
             OnModelCreatingPartial(modelBuilder);

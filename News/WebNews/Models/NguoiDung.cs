@@ -25,7 +25,7 @@ namespace WebNews.Models
         public int? SoBaiViet { get; set; }
         public int? MaQuyen { get; set; }
 
-        public virtual Quyen? MaQuyenNavigation { get; set; }
+        public virtual Quyen? Quyen { get; set; }
         public virtual ICollection<BaiViet> BaiViets { get; set; }
         public virtual ICollection<BinhLuan> BinhLuans { get; set; }
         public virtual ICollection<LuotThich> LuotThiches { get; set; }

@@ -12,8 +12,9 @@ namespace WebNews.Models
 
         public int MaDanhMuc { get; set; }
         public string TenDanhMuc { get; set; } = null!;
-        public int? SoChuDe { get; set; }
         public bool? HienThi { get; set; }
+        public string? DuongDan { get; set; }
+        public int? ThuTuHienThi { get; set; }
 
         public virtual ICollection<ChuDe> ChuDes { get; set; }
     }

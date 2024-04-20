@@ -11,7 +11,7 @@ namespace WebNews.Models
         public int? MaBaiViet { get; set; }
         public string? TaiKhoan { get; set; }
 
-        public virtual BaiViet? MaBaiVietNavigation { get; set; }
-        public virtual NguoiDung? TaiKhoanNavigation { get; set; }
+        public virtual BaiViet? BaiViet { get; set; }
+        public virtual NguoiDung? NguoiDung { get; set; }
     }
 }

@@ -6,9 +6,9 @@ namespace WebNews.Controllers
 {
     public class DanhMucController : Controller
     {
-        private readonly Data_TinTuc_MobifoneContext _context;
+        private readonly Data_NewsContext _context;
 
-        public DanhMucController(Data_TinTuc_MobifoneContext context)
+        public DanhMucController(Data_NewsContext context)
         {
             _context = context;
         }

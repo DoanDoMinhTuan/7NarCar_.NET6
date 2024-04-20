@@ -6,9 +6,9 @@ namespace WebNews.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly Data_TinTuc_MobifoneContext _context;
+        private readonly Data_NewsContext _context;
 
-        public HomeController(Data_TinTuc_MobifoneContext context)
+        public HomeController(Data_NewsContext context)
         {
             _context = context;
         }

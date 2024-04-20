@@ -6,9 +6,9 @@ namespace WebNews.Controllers
 {
     public class BaiVietController : Controller
     {
-        private readonly Data_TinTuc_MobifoneContext _context;
+        private readonly Data_NewsContext _context;
 
-        public BaiVietController(Data_TinTuc_MobifoneContext context)
+        public BaiVietController(Data_NewsContext context)
         {
             _context = context;
         }

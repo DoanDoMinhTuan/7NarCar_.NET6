@@ -227,8 +227,6 @@ C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.AssemblyInfo.cs
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.csproj.CoreCompileInputs.cache
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.RazorAssemblyInfo.cache
-C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.RazorAssemblyInfo.cs
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\staticwebassets\msbuild.WebNews.Microsoft.AspNetCore.StaticWebAssets.props
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\staticwebassets\msbuild.build.WebNews.props
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.WebNews.props
@@ -243,3 +241,5 @@ C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\refint\W
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.pdb
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.genruntimeconfig.cache
 C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\ref\WebNews.dll
+C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.RazorAssemblyInfo.cache
+C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews\obj\Debug\net6.0\WebNews.RazorAssemblyInfo.cs

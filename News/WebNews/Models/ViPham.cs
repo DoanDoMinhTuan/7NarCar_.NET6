@@ -9,6 +9,6 @@ namespace WebNews.Models
         public string NoiDungViPham { get; set; } = null!;
         public string? TaiKhoan { get; set; }
 
-        public virtual NguoiDung? TaiKhoanNavigation { get; set; }
+        public virtual NguoiDung? NguoiDung { get; set; }
     }
 }
