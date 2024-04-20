@@ -14,10 +14,5 @@ namespace WebNews.Controllers
         }
 
 
-        public IActionResult DanhMuc_Par()
-        {
-            List<DanhMuc> danhMuc = _context.DanhMucs.Include(n=>n.ChuDes).ToList();
-            return View(danhMuc);
-        }
     }
 }

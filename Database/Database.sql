@@ -72,7 +72,7 @@ create table BaiViet
 	HinhAnh nvarchar(max) null,
 	TenBaiViet nvarchar(200) not null,
 	NoiDungBaiViet nvarchar(max) not null,
-	NgayDang datetime default(getdate()),
+	NgayDang datetime not null,
 	NgayCapNhat datetime null,
 	TrangThai int default(0), --0: đã duyệt, 1 chưa duyệt
 	LuotThich int default(0),
