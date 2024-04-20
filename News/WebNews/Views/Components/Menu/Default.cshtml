@@ -1,9 +1,7 @@
 ﻿@using WebNews.Models
-@{
-    IEnumerable<DanhMuc> DanhSachDanhMuc = ViewBag.DanhMuc as IEnumerable<DanhMuc>;
-}
+@model List<DanhMuc>
 
-@foreach (var danhMuc in DanhSachDanhMuc)
+@foreach (var danhMuc in Model)
 {
     <li class="menu-item-has-children">
         <a href="@danhMuc.DuongDan">@danhMuc.TenDanhMuc</a>
