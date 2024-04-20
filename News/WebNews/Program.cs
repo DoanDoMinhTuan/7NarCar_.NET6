@@ -1,6 +1,5 @@
 using Microsoft.EntityFrameworkCore;
 using WebNews.Models;
-//using WebNews.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 

@@ -23,8 +23,8 @@ namespace WebNews.Models
         public int? MaChuDe { get; set; }
         public string? TaiKhoan { get; set; }
 
-        public virtual ChuDe? MaChuDeNavigation { get; set; }
-        public virtual NguoiDung? TaiKhoanNavigation { get; set; }
+        public virtual ChuDe ChuDe { get; set; }
+        public virtual NguoiDung? NguoiDung { get; set; }
         public virtual ICollection<BinhLuan> BinhLuans { get; set; }
         public virtual ICollection<LuotThich> LuotThiches { get; set; }
     }

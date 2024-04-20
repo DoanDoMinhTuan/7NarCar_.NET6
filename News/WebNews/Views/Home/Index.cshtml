@@ -1,4 +1,6 @@
-﻿﻿@{
+﻿@using WebNews.Models;
+@model List<BaiViet>
+﻿@{
     ViewData["Title"] = "Trang Chủ";
     Layout = "~/Views/Shared/_LayoutNews.cshtml";
 }﻿
@@ -122,7 +124,7 @@
 <section class="wpo-blog-highlights-section">
     <div class="container">
         <div class="wpo-section-title">
-            <h2>Today's Top Highlights</h2>
+            <h2>New Posts</h2>
         </div>
         <div class="row">
             <div class="col col-lg-8 col-12">
@@ -130,168 +132,50 @@
                 <div class="wpo-blog-highlights-wrap">
                     <div class="wpo-blog-items">
                         <div class="row">
-                            <div class="col col-lg-6 col-md-6 col-12">
-                                <div class="wpo-blog-item">
-                                    <div class="wpo-blog-img">
-                                        <img src="~/Assets/images/blog/img-1.jpg" alt="">
-                                        <div class="thumb">Travel</div>
-                                    </div>
-                                    <div class="wpo-blog-content">
-                                        <h2>
-                                            <a href="blog-single.html.htm">
-                                                Traveling Makes You More Inteligent
-                                                and More Energetic
-                                            </a>
-                                        </h2>
-                                        <ul>
-                                            <li>
-                                                <img src="~/Assets/images/blog/blog-avater/img-1.jpg" alt="">
-                                            </li>
-                                            <li>By <a href="blog-single.html.htm">Admin</a></li>
-                                            <li>25 Sep 2022</li>
-                                        </ul>
-                                        <p>
-                                            You can customize the view Blog post with author simple mouse click
-                                            and immediately see the result of your changes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col col-lg-6 col-md-6 col-12">
-                                <div class="wpo-blog-item">
-                                    <div class="wpo-blog-img">
-                                        <img src="~/Assets/images/blog/img-2.jpg" alt="">
-                                        <div class="thumb">Travel</div>
-                                    </div>
-                                    <div class="wpo-blog-content">
-                                        <h2>
-                                            <a href="blog-single.html.htm">
-                                                12 Things to See and Find Out in Bergen,
-                                                Norway
-                                            </a>
-                                        </h2>
-                                        <ul>
-                                            <li>
-                                                <img src="~/Assets/images/blog/blog-avater/img-2.jpg" alt="">
-                                            </li>
-                                            <li>By <a href="blog-single.html.htm">Admin</a></li>
-                                            <li>25 Sep 2022</li>
-                                        </ul>
-                                        <p>
-                                            You can customize the view Blog post with author simple mouse click
-                                            and immediately see the result of your changes.
-                                        </p>
+                            @foreach (var item in Model)
+                            {
+                                <div class="col col-lg-6 col-md-6 col-12">
+                                    <div class="wpo-blog-item">
+                                        <div class="wpo-blog-img">
+                                            <img src="~/Assets/images/blog/img-1.jpg" alt="">
+                                            <div class="thumb">
+                                                @if (item.ChuDe != null)
+                                                {
+                                                    @item.ChuDe.TenChuDe
+                                                }
+                                                else
+                                                {
+                                                    <span>Chưa có chủ đề</span>
+                                                }
+                                            </div>
+                                        </div>
+                                        <div class="wpo-blog-content">
+                                            <h2>
+                                                <a href="blog-single.html.htm">
+                                                    @item.TenBaiViet
+                                                </a>
+                                            </h2>
+                                            <ul>
+                                                <li>
+                                                    <img src="~/Assets/images/blog/blog-avater/img-1.jpg" alt="">
+                                                </li>
+                                                <li>By <a href="blog-single.html.htm">@item.NguoiDung.Ho</a></li>
+                                                <li>25 Sep 2022</li>
+                                            </ul>
+                                           @*  <p>
+                                                @if (item.NoiDungBaiViet.Length > 500)
+                                                {
+                                                    @Html.Raw(item.NoiDungBaiViet.Substring(0, 500) + "...")
+                                                }
+                                                else
+                                                {
+                                                    @Html.Raw(item.NoiDungBaiViet)
+                                                }
+                                            </p> *@
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="col col-lg-6 col-md-6 col-12">
-                                <div class="wpo-blog-item">
-                                    <div class="wpo-blog-img">
-                                        <img src="~/Assets/images/blog/img-3.jpg" alt="">
-                                        <div class="thumb">Travel</div>
-                                    </div>
-                                    <div class="wpo-blog-content">
-                                        <h2>
-                                            <a href="blog-single.html.htm">
-                                                Healthy Daily Rutine For Your Healthy
-                                                Lifestyle
-                                            </a>
-                                        </h2>
-                                        <ul>
-                                            <li>
-                                                <img src="~/Assets/images/blog/blog-avater/img-3.jpg" alt="">
-                                            </li>
-                                            <li>By <a href="blog-single.html.htm">Admin</a></li>
-                                            <li>25 Sep 2022</li>
-                                        </ul>
-                                        <p>
-                                            You can customize the view Blog post with author simple mouse click
-                                            and immediately see the result of your changes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col col-lg-6 col-md-6 col-12">
-                                <div class="wpo-blog-item">
-                                    <div class="wpo-blog-img">
-                                        <img src="~/Assets/images/blog/img-4.jpg" alt="">
-                                        <div class="thumb">Travel</div>
-                                    </div>
-                                    <div class="wpo-blog-content">
-                                        <h2>
-                                            <a href="blog-single.html.htm">
-                                                Perfect Photo Clicking Idea You Must
-                                                Khow About.
-                                            </a>
-                                        </h2>
-                                        <ul>
-                                            <li>
-                                                <img src="~/Assets/images/blog/blog-avater/img-1.jpg" alt="">
-                                            </li>
-                                            <li>By <a href="blog-single.html.htm">Admin</a></li>
-                                            <li>25 Sep 2022</li>
-                                        </ul>
-                                        <p>
-                                            You can customize the view Blog post with author simple mouse click
-                                            and immediately see the result of your changes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col col-lg-6 col-md-6 col-12">
-                                <div class="wpo-blog-item">
-                                    <div class="wpo-blog-img">
-                                        <img src="~/Assets/images/blog/img-5.jpg" alt="">
-                                        <div class="thumb">Travel</div>
-                                    </div>
-                                    <div class="wpo-blog-content">
-                                        <h2>
-                                            <a href="blog-single.html.htm">
-                                                Traveling Makes You More Inteligent
-                                                and More Energetic
-                                            </a>
-                                        </h2>
-                                        <ul>
-                                            <li>
-                                                <img src="~/Assets/images/blog/blog-avater/img-2.jpg" alt="">
-                                            </li>
-                                            <li>By <a href="blog-single.html.htm">Admin</a></li>
-                                            <li>25 Sep 2022</li>
-                                        </ul>
-                                        <p>
-                                            You can customize the view Blog post with author simple mouse click
-                                            and immediately see the result of your changes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col col-lg-6 col-md-6 col-12">
-                                <div class="wpo-blog-item">
-                                    <div class="wpo-blog-img">
-                                        <img src="~/Assets/images/blog/img-6.jpg" alt="">
-                                        <div class="thumb">Travel</div>
-                                    </div>
-                                    <div class="wpo-blog-content">
-                                        <h2>
-                                            <a href="blog-single.html.htm">
-                                                12 Things to See and Find Out in Bergen,
-                                                Norway
-                                            </a>
-                                        </h2>
-                                        <ul>
-                                            <li>
-                                                <img src="~/Assets/images/blog/blog-avater/img-3.jpg" alt="">
-                                            </li>
-                                            <li>By <a href="blog-single.html.htm">Admin</a></li>
-                                            <li>25 Sep 2022</li>
-                                        </ul>
-                                        <p>
-                                            You can customize the view Blog post with author simple mouse click
-                                            and immediately see the result of your changes.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
+                            }
                         </div>
                     </div>
                 </div>

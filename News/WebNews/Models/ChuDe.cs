@@ -17,7 +17,7 @@ namespace WebNews.Models
         public int? MaDanhMuc { get; set; }
         public bool? HienThi { get; set; }
 
-        public virtual DanhMuc? MaDanhMucNavigation { get; set; }
+        public virtual DanhMuc? DanhMuc { get; set; }
         public virtual ICollection<BaiViet> BaiViets { get; set; }
     }
 }

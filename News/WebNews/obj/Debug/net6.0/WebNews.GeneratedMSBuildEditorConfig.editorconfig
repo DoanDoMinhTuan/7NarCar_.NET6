@@ -16,6 +16,14 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = C:\Users\phanv\OneDrive\Máy tính\TinTuc\News\WebNews
 build_property._RazorSourceGeneratorDebug = 
 
+[C:/Users/phanv/OneDrive/Máy tính/TinTuc/News/WebNews/Views/BaiViet/DanhSachBaiViet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFpVmlldFxEYW5oU2FjaEJhaVZpZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/phanv/OneDrive/Máy tính/TinTuc/News/WebNews/Views/DanhMuc/DanhMuc_Par.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaE11Y1xEYW5oTXVjX1Bhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/phanv/OneDrive/Máy tính/TinTuc/News/WebNews/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 

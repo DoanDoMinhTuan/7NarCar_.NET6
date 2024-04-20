@@ -1,0 +1,23 @@
+﻿@using WebNews.Models
+@model IEnumerable<DanhMuc>
+
+@foreach (var danhMuc in Model)
+{
+    <li class="menu-item-has-children">
+        <a class="active" href="#">@danhMuc.TenDanhMuc</a>
+        @foreach (var chuDe in danhMuc.ChuDes)
+        {
+            @if (chuDe.MaDanhMuc == danhMuc.MaDanhMuc)
+            {
+                <ul class="sub-menu">
+                    <li><a href="@chuDe.">@chuDe.TenChuDe</a></li>
+                </ul>
+            }
+        }
+        
+
+    </li>
+}
+
+
+

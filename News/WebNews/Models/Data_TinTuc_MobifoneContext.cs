@@ -63,12 +63,12 @@ namespace WebNews.Models
 
                 entity.Property(e => e.TrangThai).HasDefaultValueSql("((0))");
 
-                entity.HasOne(d => d.MaChuDeNavigation)
+                entity.HasOne(d => d.ChuDe)
                     .WithMany(p => p.BaiViets)
                     .HasForeignKey(d => d.MaChuDe)
                     .HasConstraintName("FK__BaiViet__MaChuDe__2B3F6F97");
 
-                entity.HasOne(d => d.TaiKhoanNavigation)
+                entity.HasOne(d => d.NguoiDung)
                     .WithMany(p => p.BaiViets)
                     .HasForeignKey(d => d.TaiKhoan)
                     .HasConstraintName("FK__BaiViet__TaiKhoa__2C3393D0");
@@ -116,7 +116,7 @@ namespace WebNews.Models
 
                 entity.Property(e => e.TenChuDe).HasMaxLength(100);
 
-                entity.HasOne(d => d.MaDanhMucNavigation)
+                entity.HasOne(d => d.DanhMuc)
                     .WithMany(p => p.ChuDes)
                     .HasForeignKey(d => d.MaDanhMuc)
                     .HasConstraintName("FK__ChuDe__MaDanhMuc__173876EA");
