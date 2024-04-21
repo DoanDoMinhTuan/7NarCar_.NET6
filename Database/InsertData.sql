@@ -1,23 +1,23 @@
 ﻿use Data_News
 go
 -- Nhập dữ liệu danh mục
-insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Trang Chủ', 1, 'Home/Index', 1);
-insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'News', 1, 'New/Index', 2);
-insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Tin Tức', 1, 'TinTuc/Index', 3);
-insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Giới Thieu', 1, 'GioiThieu/Index', 4);
-insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Liên Hệ', 1, 'LienHe/Index', 5);
-insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Hướng Dẫn', 1, 'HuongDan/Index', 6);
+insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Trang Chủ', 1, '/Home/Index', 1);
+insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'News', 1, '/New/Index', 2);
+insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Tin Tức', 1, '/TinTuc/Index', 3);
+insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Giới Thieu', 1, '/GioiThieu/Index', 4);
+insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Liên Hệ', 1, '/LienHe/Index', 5);
+insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Hướng Dẫn', 1, '/HuongDan/Index', 6);
 
 go
 -- nhập dữ liệu chủ đề
 go
-insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Sự Kiện', 0, 1, 'SuKien', 1, 3);
-insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Khuyến Mãi', 0, 1, 'Khuyen Mai', 2, 3);
-insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'gói Cước', 0, 1, 'GoiCuoc', 3, 3);
-insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Giới Thiệu Chung', 0, 1, 'GioiThieu', 1, 4);
-insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Lịch Sử Hình Thành', 0, 1, 'GioiThieu', 2, 4);
-insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Cơ Cấu Tổ Chức', 0, 1, 'SuKien', 3, 4);
-insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Tầm Nhìn Và Sứ Mệnh', 0, 1, 'TamNhin', 4, 4);
+insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Sự Kiện', 0, 1, '/BaiViet/BaiVietChuDe?iMaChuDe=', 1, 3);
+insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Khuyến Mãi', 0, 1, '/BaiViet/BaiVietChuDe?iMaChuDe=', 2, 3);
+insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'gói Cước', 0, 1, '/BaiViet/BaiVietChuDe?iMaChuDe=', 3, 3);
+insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Giới Thiệu Chung', 0, 1, '/BaiViet/BaiVietChuDe?iMaChuDe=', 1, 4);
+insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Lịch Sử Hình Thành', 0, 1, '/BaiViet/BaiVietChuDe?iMaChuDe=', 2, 4);
+insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Cơ Cấu Tổ Chức', 0, 1, '/BaiViet/BaiVietChuDe?iMaChuDe=', 3, 4);
+insert into ChuDe(TenChuDe, LuotXem, HienThi, DuongDan, ThuTuHienThi, MaDanhMuc) values (N'Tầm Nhìn Và Sứ Mệnh', 0, 1, '/BaiViet/BaiVietChuDe?iMaChuDe=', 4, 4);
 
 -- Nhập dữ liệu quyền
 go

@@ -139,19 +139,12 @@
                                         <div class="wpo-blog-img">
                                             <img src="~/Assets/images/blog/img-1.jpg" alt="">
                                             <div class="thumb">
-                                                @if (item.ChuDe != null)
-                                                {
-                                                    @item.ChuDe.TenChuDe
-                                                }
-                                                else
-                                                {
-                                                    <span>Chưa có chủ đề</span>
-                                                }
+                                                @item.ChuDe.TenChuDe
                                             </div>
                                         </div>
                                         <div class="wpo-blog-content">
                                             <h2>
-                                                <a href="blog-single.html.htm">
+                                                <a href="/BaiViet/XemChiTietBaiViet?iMaBaiViet=@item.MaBaiViet">
                                                     @item.TenBaiViet
                                                 </a>
                                             </h2>
@@ -159,19 +152,9 @@
                                                 <li>
                                                     <img src="~/Assets/images/blog/blog-avater/img-1.jpg" alt="">
                                                 </li>
-                                                <li>By <a href="blog-single.html.htm">@item.NguoiDung.Ho</a></li>
-                                                <li>25 Sep 2022</li>
+                                                <li>By <a href="blog-single.html.htm">@item.NguoiDung.Ho @item.NguoiDung.Ten</a></li>
+                                                <li>@item.NgayDang.ToString("dd-MM-yyyy")</li>
                                             </ul>
-                                           @*  <p>
-                                                @if (item.NoiDungBaiViet.Length > 500)
-                                                {
-                                                    @Html.Raw(item.NoiDungBaiViet.Substring(0, 500) + "...")
-                                                }
-                                                else
-                                                {
-                                                    @Html.Raw(item.NoiDungBaiViet)
-                                                }
-                                            </p> *@
                                         </div>
                                     </div>
                                 </div>

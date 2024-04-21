@@ -1,6 +1,6 @@
 ﻿@using WebNews.Models
 @model BaiViet
-
+@using Microsoft.AspNetCore.Http;
 @{
     ViewData["Title"] = "Chi Tiết";
     Layout = "~/Views/Shared/_LayoutNews.cshtml";
@@ -8,9 +8,28 @@
 @{
     IEnumerable<BinhLuan> DanhSachBinhLuan = ViewBag.BinhLuan as IEnumerable<BinhLuan>;
     IEnumerable<LuotThich> DanhSachLuotThich = ViewBag.Like as IEnumerable<LuotThich>;
-    int SL = int.Parse(Model.LuotThich.ToString()) - 1;
-    Boolean KiemTra = false;
+    IEnumerable<ChuDe> DanhSachChuDe = ViewBag.ChuDe as IEnumerable<ChuDe>; 
+    IEnumerable<BaiViet> DanhSachBaiVietLienQuan = ViewBag.BaiVietLienQuan as IEnumerable<BaiViet>;
+    // int SL = int.Parse(Model.LuotThich.ToString()) - 1;
+    // Boolean KiemTra = false;
 }
+
+@{
+    var httpContext = Context.Request.HttpContext;
+    var jsonFromSession = httpContext.Session.GetString("NguoiDung");
+
+    string TaiKhoan = null;
+    string Ho = null;
+    string Ten = null;
+    if (!string.IsNullOrEmpty(jsonFromSession))
+    {
+        var nguoiDung = Newtonsoft.Json.JsonConvert.DeserializeObject<NguoiDung>(jsonFromSession);
+        TaiKhoan = nguoiDung.TaiKhoan;
+        Ho = nguoiDung.Ho;
+        Ten = nguoiDung.Ten;
+    }
+}
+
 
 <div class="wpo-breadcumb-area">
     <div class="container">
@@ -108,45 +127,56 @@
                         <div class="comments-section">
                             <h3 class="comments-title">@DanhSachBinhLuan.Count() Bình luận</h3>
                             <ol class="comments">
-                                @foreach(var item in DanhSachBinhLuan){
-                                <li class="comment even thread-even depth-1" id="comment-1">
-                                    <div id="div-comment-1">
-                                        <div class="comment-theme">
-                                            <div class="comment-image"><img src="~/assets/images/blog-details/comments-author/img-1.jpg" alt=""></div>
-                                        </div>
-                                        <div class="comment-main-area">
-                                            <div class="comment-wrapper">
-                                                <div class="comments-meta">
-                                                    <h4>
-                                                        @item.NguoiDung.Ho @Model.NguoiDung.Ten <span class="comments-date">
-                                                            @item.NgayBinhLuan.ToString("dd-MM-yyyy")
-                                                        </span>
-                                                    </h4>
-                                                </div>
-                                                <div class="comment-area">
-                                                    <p>
-                                                        @Html.Raw(item.NoiDungBinhLuan)
-                                                    </p>
+                                @foreach (var item in DanhSachBinhLuan)
+                                {
+                                    <li class="comment even thread-even depth-1" id="comment-1">
+                                        <div id="div-comment-1">
+                                            <div class="comment-theme">
+                                                <div class="comment-image"><img src="~/assets/images/blog-details/comments-author/img-1.jpg" alt=""></div>
+                                            </div>
+                                            <div class="comment-main-area">
+                                                <div class="comment-wrapper">
+                                                    <div class="comments-meta">
+                                                        <h4>
+                                                            @item.NguoiDung.Ho @Model.NguoiDung.Ten <span class="comments-date">
+                                                                @item.NgayBinhLuan.ToString("dd-MM-yyyy")
+                                                            </span>
+                                                        </h4>
+                                                    </div>
+                                                    <div class="comment-area">
+                                                        <p>
+                                                            @Html.Raw(item.NoiDungBinhLuan)
+                                                        </p>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
-                                    </div>
-                                </li>
+                                    </li>
                                 }
                             </ol>
                         </div>
                         <!-- end comments-section -->
 
                         <div class="comment-respond">
-                            <h3 class="comment-reply-title">Bình luận</h3>
-                            <form class="comment-form">
-                                <div class="form-textarea">
-                                    <textarea id="comment" placeholder="Nội dung bình luận..."></textarea>
-                                </div>
-                                <div class="form-submit">
-                                    <input id="submit" value="Đăng bình luận" type="submit">
-                                </div>
-                            </form>
+                            @if (null != TaiKhoan)
+                            {
+                                <h3 class="comment-reply-title">Bình luận</h3>
+                                <form id="commentForm">
+                                    <input type="hidden" name="MaBaiViet" value="@Model.MaBaiViet">
+                                    <div class="form-textarea">
+                                        <textarea name="NoiDungBinhLuan" placeholder="Nội dung bình luận..."></textarea>
+                                    </div>
+                                    <div class="form-submit">
+                                        <button type="button" class="btn btn-primary" id="submitBtn">Bình Luận</button>
+                                    </div>
+                                </form>
+                            }
+                            else
+                            {
+                                <h3 class="comment-reply-title">Bình luận</h3>
+                                <span>Yêu cầu <a href="/DangNhap/DangNhap">Đăng Nhập</a> để bình luận</span>
+                            }
+
                         </div>
                     </div> <!-- end comments-area -->
                 </div>
@@ -157,8 +187,8 @@
                         <div class="img-holder">
                             <img src="assets/images/blog/about-widget.jpg" alt="">
                         </div>
-                        <h4>Jenny Watson</h4>
-                        <p>Hi! beautiful people. I`m an authtor of this blog. Read our post - stay with us</p>
+                        <h4>@Model.NguoiDung.Ho @Model.NguoiDung.Ten</h4>
+                        <p>Giúp người khác cũng là giúp chính mình, bởi điều tốt ta cho đi rồi sẽ quay trở lại với ta.</p>
                         <div class="social">
                             <ul class="clearfix">
                                 <li><a href="#"><i class="ti-facebook"></i></a></li>
@@ -171,110 +201,67 @@
                             <img src="assets/images/blog/ab.png" alt="">
                         </div>
                     </div>
-                    <div class="widget search-widget">
-                        <form>
-                            <div>
-                                <input type="text" class="form-control" placeholder="Search Post..">
-                                <button type="submit"><i class="ti-search"></i></button>
-                            </div>
-                        </form>
-                    </div>
                     <div class="widget category-widget">
-                        <h3>Categories</h3>
+                        <h3>Chủ Đề</h3>
                         <ul>
-                            <li><a href="blog-single.html.htm">Lifestyle<span>(05)</span></a></li>
-                            <li><a href="blog-single.html.htm">Inspiration <span>(07)</span></a></li>
-                            <li><a href="blog-single.html.htm">Fashion <span>(03)</span></a></li>
-                            <li><a href="blog-single.html.htm">Photography <span>(06)</span></a></li>
-                            <li><a href="blog-single.html.htm">Travel <span>(12)</span></a></li>
-                            <li><a href="blog-single.html.htm">Business <span>(08)</span></a></li>
+                            @foreach (var item in DanhSachChuDe)
+                            {
+                                <li><a href="@item.DuongDan@item.MaChuDe">@item.TenChuDe</a></li>
+                            }
+                         
                         </ul>
                     </div>
                     <div class="widget recent-post-widget">
-                        <h3>Related Posts</h3>
+                        <h3>Bài viết liên quan</h3>
                         <div class="posts">
-                            <div class="post">
-                                <div class="img-holder">
-                                    <img src="assets/images/recent-posts/img-1.jpg" alt="">
+                            @foreach (var item in DanhSachBaiVietLienQuan)
+                            {
+                                <div class="post">
+                                    <div class="img-holder">
+                                        <img src="~/Assets/images/recent-posts/img-1.jpg" alt="">
+                                    </div>
+                                    <div class="details">
+                                        <span class="date">@item.NgayDang.ToString("dd-MM-yyyy")</span>
+                                        <h4>
+                                            <a href="/BaiViet/XemChiTietBaiViet?iMaBaiViet=@item.MaBaiViet">
+                                                @item.TenBaiViet
+                                            </a>
+                                        </h4>
+                                    </div>
                                 </div>
-                                <div class="details">
-                                    <span class="date">19 Jun 2022 </span>
-                                    <h4>
-                                        <a href="blog-single.html.htm">
-                                            Perfect Photo Clicking Idea You Must
-                                            Know.
-                                        </a>
-                                    </h4>
-                                </div>
-                            </div>
-                            <div class="post">
-                                <div class="img-holder">
-                                    <img src="assets/images/recent-posts/img-2.jpg" alt="">
-                                </div>
-                                <div class="details">
-                                    <span class="date">22 May 2022 </span>
-                                    <h4>
-                                        <a href="blog-single.html.htm">Best tourism site all over the world.</a>
-                                    </h4>
-                                </div>
-                            </div>
-                            <div class="post">
-                                <div class="img-holder">
-                                    <img src="assets/images/recent-posts/img-3.jpg" alt="">
-                                </div>
-                                <div class="details">
-                                    <span class="date">12 Apr 2022 </span>
-                                    <h4><a href="blog-single.html.htm">Whats In Trend in Now Woman Fashion.</a></h4>
-                                </div>
-                            </div>
-                            <div class="post">
-                                <div class="img-holder">
-                                    <img src="assets/images/recent-posts/img-4.jpg" alt="">
-                                </div>
-                                <div class="details">
-                                    <span class="date">12 Apr 2022 </span>
-                                    <h4><a href="blog-single.html.htm">Top 10 Healthy Food of Your Menu.</a></h4>
-                                </div>
-                            </div>
+                            }
                         </div>
-                    </div>
-                    <div class="widget wpo-instagram-widget">
-                        <div class="widget-title">
-                            <h3>Instagram</h3>
-                        </div>
-                        <ul class="d-flex">
-                            <li><a href="#"><img src="assets/images/instragram/13.jpg" alt=""></a></li>
-                            <li><a href="#"><img src="assets/images/instragram/14.jpg" alt=""></a></li>
-                            <li><a href="#"><img src="assets/images/instragram/15.jpg" alt=""></a></li>
-                            <li><a href="#"><img src="assets/images/instragram/16.jpg" alt=""></a></li>
-                            <li><a href="#"><img src="assets/images/instragram/17.jpg" alt=""></a></li>
-                            <li><a href="#"><img src="assets/images/instragram/18.jpg" alt=""></a></li>
-                        </ul>
-                    </div>
-                    <div class="widget tag-widget">
-                        <h3>Tags</h3>
-                        <ul>
-                            <li><a href="#">Travel</a></li>
-                            <li><a href="#">Food</a></li>
-                            <li><a href="#">Lifestyle</a></li>
-                            <li><a href="#">Business</a></li>
-                            <li><a href="#">Idea</a></li>
-                            <li><a href="#">Finance</a></li>
-                            <li><a href="#">Corporate</a></li>
-                            <li><a href="#">Culture</a></li>
-                            <li><a href="#">Gym</a></li>
-                        </ul>
-                    </div>
-                    <div class="wpo-contact-widget widget">
-                        <h2>How We Can <br> Help You!</h2>
-                        <p>
-                            labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo
-                            viverra maecenas accumsan lacus vel facilisis.
-                        </p>
-                        <a href="contact.html.htm">Contact Us</a>
                     </div>
                 </div>
             </div>
         </div>
-    </div> <!-- end container -->
+    </div>
+    <!-- end container -->
 </section>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+    document.getElementById("submitBtn").addEventListener("click", function () {
+        var form = document.getElementById("commentForm");
+        var formData = new FormData(form);
+
+        var xhr = new XMLHttpRequest();
+        xhr.open("POST", "/BaiViet/ThemBinhLuan");
+        xhr.onload = function () {
+            if (xhr.status === 200) {
+                // Xử lý phản hồi thành công
+                var currentUrl = window.location.origin + window.location.pathname;
+                window.location.href = currentUrl + "?iMaBaiViet=" + formData.get("MaBaiViet");
+            } else if (data.error) {
+                window.location.href = "/DangNhap/DangNhap";
+            }
+            else {
+
+            }
+        };
+        xhr.onerror = function () {
+            // Xử lý lỗi kết nối
+            alert("Lỗi kết nối. Vui lòng thử lại sau.");
+        };
+        xhr.send(formData);
+    });
+</script>
