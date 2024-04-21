@@ -7,6 +7,15 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
+// Thêm dịch vụ Session vào ứng dụng
+builder.Services.AddSession(options =>
+{
+    // Cấu hình các tùy chọn của Session
+    options.IdleTimeout = TimeSpan.FromMinutes(30);
+    options.Cookie.HttpOnly = true;
+    // Các tùy chọn khác...
+});
+
 builder.Services.AddDbContext<Data_NewsContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
@@ -28,6 +37,9 @@ app.UseStaticFiles();
 app.UseRouting();
 
 app.UseAuthorization();
+
+// Thêm middleware Session vào pipeline của ứng dụng
+app.UseSession();
 
 app.MapControllerRoute(
     name: "default",
