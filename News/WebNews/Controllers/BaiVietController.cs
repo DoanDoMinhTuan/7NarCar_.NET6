@@ -1,6 +1,9 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Hosting;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Newtonsoft.Json;
+using System.Drawing;
+using System.Reflection.PortableExecutable;
 using WebNews.Models;
 
 namespace WebNews.Controllers
@@ -8,15 +11,18 @@ namespace WebNews.Controllers
     public class BaiVietController : Controller
     {
         private readonly Data_NewsContext _context;
+        private readonly IWebHostEnvironment _webHostEnvironment;
 
-        public BaiVietController(Data_NewsContext context)
+        public BaiVietController(Data_NewsContext context, IWebHostEnvironment webHostEnvironment)
         {
             _context = context;
+            _webHostEnvironment = webHostEnvironment; ;
         }
 
-        public ActionResult DanhSachBaiViet()
+
+        public async Task<ActionResult> DanhSachBaiViet()
         {
-            List<BaiViet> baiViet = _context.BaiViets.Include(n => n.ChuDe).Include(n => n.NguoiDung).ToList();
+            List<BaiViet> baiViet = await _context.BaiViets.Include(n => n.ChuDe).Include(n => n.NguoiDung).ToListAsync();
             return View(baiViet);
         }
 
@@ -173,5 +179,99 @@ namespace WebNews.Controllers
         }
 
 
+
+        // Thêm mới bài viết
+        [HttpGet]
+        public async Task<ActionResult> ThemMoiBaiViet()
+        {
+           List<ChuDe> chuDe = await _context.ChuDes.ToListAsync();
+            return View(chuDe);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<ActionResult> ThemMoiBaiViet(BaiViet model, IFormFile imageFile)
+        {
+            try
+            {
+                #region Kiểm tra đăng nhập
+                var json = HttpContext.Session.GetString("NguoiDung");
+
+                if (json == null)
+                {
+                    TempData["SweetMessage"] = "Error|Vui lòng đăng nhập lại";
+                    return Json(new { error = "Vui lòng đăng nhập lại" });
+                    ////return RedirectToAction("DangNhap", "DangNhap");
+                }
+                var nguoiDungSesion = JsonConvert.DeserializeObject<NguoiDung>(json);
+                #endregion
+
+
+                #region Thêm mới bài viết
+                if (imageFile != null && imageFile.Length > 0)
+                {
+                    // Xác định đường dẫn đến thư mục wwwroot/assets/images
+                    string uploadsFolder = Path.Combine(_webHostEnvironment.WebRootPath, "Assets", "HinhAnh", "AnhBaiViet");
+
+                    // Tạo tên tệp hình ảnh duy nhất
+                    string uniqueFileName = Guid.NewGuid().ToString() + "_" + imageFile.FileName;
+
+                    // Đường dẫn đầy đủ đến tệp hình ảnh
+                    string filePath = Path.Combine(uploadsFolder, uniqueFileName);
+
+                    // Lưu hình ảnh vào thư mục đích
+                    using (var fileStream = new FileStream(filePath, FileMode.Create))
+                    {
+                        await imageFile.CopyToAsync(fileStream);
+                    }
+
+                    // Nếu lưu thành công, bạn có thể thực hiện các thao tác tiếp theo ở đây
+
+                    BaiViet bv = new BaiViet();
+                    bv.HinhAnh = uniqueFileName;
+                    bv.TenBaiViet = model.TenBaiViet;
+                    bv.NoiDungBaiViet = model.NoiDungBaiViet;
+                    bv.NgayDang = DateTime.Now.Date;
+                    bv.NgayCapNhat = DateTime.Now.Date;
+                    if (nguoiDungSesion.MaQuyen == 1) // admin
+                    {
+                        bv.TrangThai = 0;
+                    }
+                    else
+                    {
+                        bv.TrangThai = 1; // Kiểm duyệt
+                    }
+                    bv.LuotThich = 0;
+                    bv.BinhLuan = 0;
+                    bv.LuotXem = 0;
+                    bv.MaChuDe = model.MaChuDe;
+                    bv.TaiKhoan = nguoiDungSesion.TaiKhoan;
+
+                    // cộng điểm thành tích
+                    var diem = await _context.NguoiDungs.SingleOrDefaultAsync(n => n.TaiKhoan == nguoiDungSesion.TaiKhoan);
+                    diem.DiemThanhTich = diem.DiemThanhTich + 5;
+                    diem.SoBaiViet = diem.SoBaiViet + 1;
+
+                    _context.BaiViets.Add(bv);
+                    _context.SaveChanges();
+                    TempData["SweetMessage"] = "Success|Thêm bài viết thành công";
+
+                    #endregion
+
+                    return RedirectToAction("Index", "Home");
+                }
+                else
+                {
+                    TempData["SweetMessage"] = "Error|Lỗi upload hình ảnh";
+                    return View();
+                }
+            }
+            catch
+            {
+                TempData["ToastMessage"] = "Error|Không thể thực hiện";
+                // Return erro 500
+                return StatusCode(500, "Đã xảy ra lỗi. vui lòng thử lại");
+            }
+        }
     }
 }

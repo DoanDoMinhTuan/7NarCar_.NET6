@@ -50,6 +50,9 @@
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
     <!-- Thông báo Toastr-->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" rel="stylesheet" />
+    <!-- ckeditor-->
+    <script src="https://cdn.ckeditor.com/ckeditor5/34.0.0/classic/ckeditor.js"></script>
+
 </head>
 
 <body>
@@ -73,7 +76,7 @@
                                 else
                                 {
                                     <ul>
-                                        <li class="update"><span><a href="/DangNhap/DangNhap" style="color:white">Đăng Bài</a></span></li>
+                                        <li class="update"><span><a href="/BaiViet/ThemMoiBaiViet" style="color:white">Đăng Bài</a></span></li>
                                         <li>Chào mừng <b>@Ho @Ten </b> bạn đến với website của chúng tôi</li>
                                     </ul>
                                 }
@@ -449,4 +452,16 @@
         });
     </script>
     <!-- #endregion -->
+
+    <script>
+        ClassicEditor
+            .create(document.querySelector('#editor'))
+            .then(editor => {
+                console.log(editor);
+            })
+            .catch(error => {
+                console.error(error);
+            });
+    </script>
+
 </body>
