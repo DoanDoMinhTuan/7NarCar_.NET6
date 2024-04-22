@@ -107,3 +107,9 @@ create table LuotThich
 	Foreign key(MaBaiViet) references BaiViet(MaBaiViet) on delete cascade,
 	Foreign key(TaiKhoan) references NguoiDung(TaiKhoan),
 )
+go
+create table EmailThongBao
+(
+	Email nvarchar(200) primary key,
+	TrangThai
+)

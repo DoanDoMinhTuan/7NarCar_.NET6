@@ -20,6 +20,7 @@ namespace WebNews.Models
         public virtual DbSet<BinhLuan> BinhLuans { get; set; } = null!;
         public virtual DbSet<ChuDe> ChuDes { get; set; } = null!;
         public virtual DbSet<DanhMuc> DanhMucs { get; set; } = null!;
+        public virtual DbSet<EmailThongBao> EmailThongBaos { get; set; } = null!;
         public virtual DbSet<LuotThich> LuotThiches { get; set; } = null!;
         public virtual DbSet<NguoiDung> NguoiDungs { get; set; } = null!;
         public virtual DbSet<Quyen> Quyens { get; set; } = null!;
@@ -51,9 +52,7 @@ namespace WebNews.Models
 
                 entity.Property(e => e.NgayCapNhat).HasColumnType("datetime");
 
-                entity.Property(e => e.NgayDang)
-                    .HasColumnType("datetime")
-                    .HasDefaultValueSql("(getdate())");
+                entity.Property(e => e.NgayDang).HasColumnType("datetime");
 
                 entity.Property(e => e.TaiKhoan)
                     .HasMaxLength(50)
@@ -138,6 +137,16 @@ namespace WebNews.Models
                 entity.Property(e => e.HienThi).HasDefaultValueSql("((1))");
 
                 entity.Property(e => e.TenDanhMuc).HasMaxLength(100);
+            });
+
+            modelBuilder.Entity<EmailThongBao>(entity =>
+            {
+                entity.HasKey(e => e.Email)
+                    .HasName("PK__EmailTho__A9D105359A747690");
+
+                entity.ToTable("EmailThongBao");
+
+                entity.Property(e => e.Email).HasMaxLength(200);
             });
 
             modelBuilder.Entity<LuotThich>(entity =>

@@ -245,3 +245,6 @@ insert into BinhLuan (NoiDungBinhLuan, NgayBinhLuan, MaBaiViet, TaiKhoan) values
 insert into BinhLuan (NoiDungBinhLuan, NgayBinhLuan, MaBaiViet, TaiKhoan) values (N'Bài viết rất hay', '11/01/2022', 2, 'nhung');
 insert into BinhLuan (NoiDungBinhLuan, NgayBinhLuan, MaBaiViet, TaiKhoan) values (N'Cảm ơn bạn. Đúng phần mình sắp học môn này trên trường', '11/01/2022', 2, 'trang');
 insert into BinhLuan (NoiDungBinhLuan, NgayBinhLuan, MaBaiViet, TaiKhoan) values (N'Bài viết hữu ích', '11/01/2022', 2, 'thang');
+go
+-- Nhập phần thông báo
+insert into EmailThongBao (Email, TrangThai) values ('clontomi@gmail.com', 1);
