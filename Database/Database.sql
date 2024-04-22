@@ -111,5 +111,5 @@ go
 create table EmailThongBao
 (
 	Email nvarchar(200) primary key,
-	TrangThai
+	TrangThai bit,
 )
