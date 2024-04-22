@@ -55,7 +55,7 @@
                                             </div>
                                             <div class="col-lg-12 col-md-12 col-12">
                                                 <label for="email2">Nội Dung</label>
-                                                <textarea name="NoiDungBaiViet" id="editor" required></textarea>
+                                                <textarea id="NoiDung" name="NoiDungBaiViet"></textarea>
                                             </div>
                                         </div>
                                     </div>
@@ -76,7 +76,7 @@
                         <div class="cout-order-area">
                             <div class="oreder-item ">
                                 <ul>
-                                    <li class="o-header">Danh sách chủ đề</span></li>
+                                    <li class="o-header">Danh sách chủ đề</li>
                                     @foreach (var item in Model)
                                     {
                                         <li><a href="@item.DuongDan@item.MaChuDe">@item.TenChuDe</a></li>
@@ -90,11 +90,12 @@
         </form>
     </div>
 </div>
-<script>
-    document.getElementById("myForm").addEventListener("submit", function (event) {
-        // Kiểm tra và xử lý trước khi gửi form (nếu cần)
 
-        // Gửi form bằng JavaScript
-        this.submit();
-    });
+
+<script>
+    ClassicEditor
+        .create(document.querySelector('#NoiDung'))
+        .catch(error => {
+            console.error(error);
+        });
 </script>
