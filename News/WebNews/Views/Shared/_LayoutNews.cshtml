@@ -43,8 +43,13 @@
     <link href="~/Assets/css/component.css" rel="stylesheet">
     <link href="~/Assets/sass/style.css" rel="stylesheet">
     <link href="~/Assets/css/responsive.css" rel="stylesheet">
+    <script src="~/assets/js/jquery.min.js"></script>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-ajax-unobtrusive/3.2.6/jquery.unobtrusive-ajax.min.js"></script>
+
+
+
+
+    @* <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-ajax-unobtrusive/3.2.6/jquery.unobtrusive-ajax.min.js"></script> *@
 
     <!-- Thông báo popup SweetAlert-->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
@@ -52,6 +57,9 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" rel="stylesheet" />
     <!-- ckeditor-->
     <script src="https://cdn.ckeditor.com/ckeditor5/38.0.0/classic/ckeditor.js"></script>
+@*     <!-- jQuery CDN cho phiên bản 3.x -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> *@
+
 
 </head>
 
@@ -292,44 +300,42 @@
                         <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
                             <div class="widget about-widget">
                                 <div class="logo widget-title">
-                                    <img src="~/Assets/images/logo2.png" alt="blog">
+                                    <img src="https://www.mobifone.vn/assets/source/image/logo.png?v=1.01" alt="blog">
                                 </div>
-                                <p>
-                                    There are many variations of passages of Lorem Ipsum available, but the majority have
-                                    suffered alteration in some form, by injected humour, or randomised words which
-                                    don't look even slightly believable.
-                                </p>
+                                <p>Địa điểm Giao Dich TP Long Xuyên (An Giang)</p>
+                                <b>Điện thoại: 02963727696</b><br />
+                                <b>Giờ làm việc: T2-T7: Sáng 7h30-11h, Chiều 13h-17h; CN: nghỉ; Lễ/Tết: 8h30-11h30</b>
 
                             </div>
                         </div>
                         <div class="col col-lg-3 col-md-6 col-sm-12 col-12">
                             <div class="widget link-widget">
                                 <div class="widget-title">
-                                    <h3>Important Link</h3>
+                                    <h3>Danh Mục</h3>
                                 </div>
                                 <ul>
-                                    <li><a href="blog.html.htm">News</a></li>
-                                    <li><a href="blog.html.htm">Career </a></li>
-                                    <li><a href="blog.html.htm">Technology</a></li>
-                                    <li><a href="blog.html.htm">Startups</a></li>
-                                    <li><a href="blog.html.htm">Gadgets</a></li>
+                                    <li><a href="blog.html.htm">Trang Chủ</a></li>
+                                    <li><a href="blog.html.htm">Tin Tức </a></li>
+                                    <li><a href="blog.html.htm">Giới Thiệu</a></li>
+                                    <li><a href="blog.html.htm">Liên Hệ</a></li>
+                                    <li><a href="blog.html.htm">Hướng Dẫn</a></li>
                                 </ul>
                             </div>
                         </div>
                         <div class="col col-lg-4 col-md-6 col-sm-12 col-12">
                             <div class="widget tag-widget">
                                 <div class="widget-title">
-                                    <h3>Browse by Tag </h3>
+                                    <h3>Thẻ Tag </h3>
                                 </div>
                                 <ul>
-                                    <li><a href="travels.html.htm">Travel</a></li>
-                                    <li><a href="business.html.htm">Business</a></li>
-                                    <li><a href="lifestyle.html.htm">Lifestyle</a></li>
-                                    <li><a href="blog.html.htm">Marketing</a></li>
-                                    <li><a href="blog.html.htm">Medical</a></li>
-                                    <li><a href="blog.html.htm">Sports</a></li>
-                                    <li><a href="blog.html.htm">Career</a></li>
-                                    <li><a href="foods.html.htm">Foods</a></li>
+                                    <li><a href="travels.html.htm">Khuyến mãi</a></li>
+                                    <li><a href="business.html.htm">Sim</a></li>
+                                    <li><a href="lifestyle.html.htm">Tin tức</a></li>
+                                    <li><a href="blog.html.htm">Đời sống</a></li>
+                                    <li><a href="blog.html.htm">Xã hội</a></li>
+                                    <li><a href="blog.html.htm">Data</a></li>
+                                    <li><a href="blog.html.htm">Dịch vụ</a></li>
+                                    <li><a href="foods.html.htm">Pháp luật</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -337,7 +343,7 @@
                         <div class="col col-lg-2 col-md-6 col-sm-12 col-12">
                             <div class="widget social-widget">
                                 <div class="widget-title">
-                                    <h3>Social Media</h3>
+                                    <h3>kết nối</h3>
                                 </div>
                                 <ul>
                                     <li>
@@ -363,9 +369,7 @@
                     <div class="row">
                         <div class="col col-xs-12">
                             <p class="copyright">
-                                Copyright &copy; 2022 Bloggar by <a href="index.html.htm">wpOceans</a>.
-                                All
-                                Rights Reserved.
+                                © Copyright 2024 - Đoàn Thị Như Ý
                             </p>
                         </div>
                     </div>
@@ -453,7 +457,7 @@
     </script>
     <!-- #endregion -->
 
-    <script>
+   @*  <script>
         ClassicEditor
             .create(document.querySelector('#editor'))
             .then(editor => {
@@ -462,6 +466,14 @@
             .catch(error => {
                 console.error(error);
             });
-    </script>
+    </script> *@
 
+    <script>
+        // Định nghĩa hàm myFunction
+        function myFunction(event) {
+            // Xử lý sự kiện touchstart ở đây
+            console.log('Sự kiện touchstart đã xảy ra.');
+        }
+        document.addEventListener('touchstart', myFunction, { passive: false });
+    </script>
 </body>

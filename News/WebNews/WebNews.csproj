@@ -7,8 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Views\DanhMuc\**" />
+    <Content Remove="Views\DanhMuc\**" />
+    <EmbeddedResource Remove="Views\DanhMuc\**" />
+    <None Remove="Views\DanhMuc\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="Models\" />
-    <Folder Include="Views\DanhMuc\" />
     <Folder Include="wwwroot\Assets\HinhAnh\AnhBaiViet\" />
     <Folder Include="wwwroot\Assets\HinhAnh\AnhDaiDien\" />
   </ItemGroup>
