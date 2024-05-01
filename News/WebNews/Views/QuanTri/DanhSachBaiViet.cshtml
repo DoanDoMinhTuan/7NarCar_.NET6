@@ -29,27 +29,34 @@
             <div class="wpo-blog-sponsored-wrap">
                 <div class="wpo-blog-items">
                     <div class="row">
-                        <table>
-                            <tr>
-                                <th>Mã bài viết</th>
-                                <th>Tên Bài Viết</th>
-                                <th>Người Đăng</th>
-                                <th>Tùy Chọn</th>
-                            </tr>
-                            @foreach (var item in Model)
-                            {
+                        @if (Model.Count() == 0)
+                        {
+                            <b>Không có bài viết nào cần duyệt</b>
+                        }
+                        else
+                        {
+                            <table>
                                 <tr>
-                                    <td>@item.MaBaiViet</td>
-                                    <td>@item.TenBaiViet</td>
-                                    <td>@item.NguoiDung.Ho @item.NguoiDung.Ten</td>
-                                 
-                                    <td>
-                                        <a href="/QuanTri/DuyetBaiViet?iMaBaiViet=@item.TaiKhoan">Duyệt</a> |
-                                        <a href="/QuanTri/XoaBaiViet?iMaBaiViet=@item.TaiKhoan">Xóa</a>
-                                    </td>
+                                    <th>Mã bài viết</th>
+                                    <th>Tên Bài Viết</th>
+                                    <th>Người Đăng</th>
+                                    <th>Tùy Chọn</th>
                                 </tr>
-                            }
-                        </table>
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td>@item.MaBaiViet</td>
+                                        <td>@item.TenBaiViet</td>
+                                        <td>@item.NguoiDung.Ho @item.NguoiDung.Ten</td>
+
+                                        <td>
+                                            <a href="/QuanTri/DuyetBaiViet?iMaBaiViet=@item.MaBaiViet">Duyệt</a> |
+                                            <a href="/QuanTri/XoaBaiViet?iMaBaiViet=@item.MaBaiViet">Xóa</a>
+                                        </td>
+                                    </tr>
+                                }
+                            </table>
+                        }
                     </div>
                 </div>
             </div>

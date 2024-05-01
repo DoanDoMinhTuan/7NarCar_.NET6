@@ -188,8 +188,8 @@ namespace WebNews.Controllers
                 var baiViet = await _context.BaiViets.SingleOrDefaultAsync(n => n.MaBaiViet == iMaBaiViet);
                 if (baiViet != null)
                 {
-                    _context.SaveChanges();
                     _context.BaiViets.Remove(baiViet);
+                    _context.SaveChanges();
                 }
 
                 TempData["ToastMessage"] = "Success|Xóa bài viết thành công";
