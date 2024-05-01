@@ -2,7 +2,7 @@
 go
 -- Nhập dữ liệu danh mục
 insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Trang Chủ', 1, '/Home/Index', 1);
-insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'News', 1, '/New/Index', 2);
+insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'News', 0, '/New/Index', 2);
 insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Tin Tức', 1, '/TinTuc/Index', 3);
 insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Giới Thieu', 1, '/GioiThieu/Index', 4);
 insert into DanhMuc(TenDanhMuc, HienThi, DuongDan, ThuTuHienThi) values (N'Liên Hệ', 1, '/LienHe/Index', 5);
