@@ -213,6 +213,13 @@ namespace WebNews.Controllers
                     // Xác định đường dẫn đến thư mục wwwroot/assets/images
                     string uploadsFolder = Path.Combine(_webHostEnvironment.WebRootPath, "Assets", "HinhAnh", "AnhBaiViet");
 
+                    // Kiểm tra xem thư mục đã tồn tại chưa
+                    if (!Directory.Exists(uploadsFolder))
+                    {
+                        // Nếu thư mục không tồn tại, tạo mới thư mục
+                        Directory.CreateDirectory(uploadsFolder);
+                    }
+
                     // Tạo tên tệp hình ảnh duy nhất
                     string uniqueFileName = Guid.NewGuid().ToString() + "_" + imageFile.FileName;
 
