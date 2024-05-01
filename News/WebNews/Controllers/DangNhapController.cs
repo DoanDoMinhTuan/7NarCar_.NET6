@@ -105,5 +105,18 @@ namespace WebNews.Controllers
                 return StatusCode(500, "Đã xảy ra lỗi. vui lòng thử lại");
             }
         }
+
+        public ActionResult DangXuat()
+        {
+            // Xóa thông tin người dùng khỏi session
+            HttpContext.Session.Remove("NguoiDung");
+
+            // Đánh dấu rằng người dùng đã đăng xuất
+            HttpContext.Session.SetString("DaDangXuat", "true");
+
+            TempData["ToastMessage"] = "Success|Đăng xuất thành công";
+
+            return RedirectToAction("Index", "Home");
+        }
     }
 }

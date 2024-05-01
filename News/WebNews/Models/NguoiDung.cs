@@ -23,7 +23,7 @@ namespace WebNews.Models
         public string? HinhAnh { get; set; }
         public int? DiemThanhTich { get; set; }
         public int? SoBaiViet { get; set; }
-        public int? MaQuyen { get; set; }
+        public int MaQuyen { get; set; }
 
         public virtual Quyen? Quyen { get; set; }
         public virtual ICollection<BaiViet> BaiViets { get; set; }

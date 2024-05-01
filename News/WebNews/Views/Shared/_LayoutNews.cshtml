@@ -9,12 +9,14 @@
     string TaiKhoan = null;
     string Ho = null;
     string Ten = null;
+    int Quyen = 2;
     if (!string.IsNullOrEmpty(jsonFromSession))
     {
         var nguoiDung = Newtonsoft.Json.JsonConvert.DeserializeObject<NguoiDung>(jsonFromSession);
         TaiKhoan = nguoiDung.TaiKhoan;
         Ho = nguoiDung.Ho;
         Ten = nguoiDung.Ten;
+        Quyen = nguoiDung.MaQuyen;
     }
 }
 
@@ -57,10 +59,26 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" rel="stylesheet" />
     <!-- ckeditor-->
     <script src="https://cdn.ckeditor.com/ckeditor5/38.0.0/classic/ckeditor.js"></script>
-@*     <!-- jQuery CDN cho phiên bản 3.x -->
+    @*     <!-- jQuery CDN cho phiên bản 3.x -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script> *@
 
+    <style>
+        table {
+            font-family: arial, sans-serif;
+            border-collapse: collapse;
+            width: 100%;
+        }
 
+        td, th {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #dddddd;
+        }
+    </style>
 </head>
 
 <body>
@@ -126,60 +144,78 @@
                                 <button class="menu-close"><i class="ti-close"></i></button>
                                 <ul class="nav navbar-nav mb-2 mb-lg-0">
 
-
-                                    @* @await Component.InvokeAsync("Menu") *@
                                     @await Component.InvokeAsync(typeof(WebNews.Views.Components.MenuComponent))
-                                    @* @await Component.InvokeAsync("Menu", new { viewName = "Components/Menu" }) *@
+
+                                    @if (!string.IsNullOrEmpty(TaiKhoan))
+                                    {
+                                        if (Quyen == 1)
+                                        {
+                                            <li class="menu-item-has-children">
+                                                <a class="active" href="#">Quản Lý</a>
+                                                <ul class="sub-menu">
+                                                    <li><a class="active" href="/QuanTri/DanhSachThanhVien">Quản Lý Khách Hàng</a></li>
+                                                    <li><a class="active" href="/QuanTri/DanhSachChuDe">Quản Lý Chủ Đề</a></li>
+                                                    <li><a class="active" href="/QuanTri/DanhSachBaiViet">Quản Lý Bài Viết</a></li>
+                                                    <li><a href="/DangNhap/DangXuat">Đăng Xuất</a></li>
+                                                </ul>
+                                            </li>
+                                        }
+                                        else if (Quyen == 2)
+                                        {
+                                            <li class="menu-item-has-children">
+                                                <a class="active" href="#">@Ho @Ten</a>
+                                                <ul class="sub-menu">
+                                                @*     <li><a class="active" href="index.html.htm">Cá Nhân</a></li>
+                                                    <li><a href="index-2.html.htm">Bài Viết Của Bạn </a></li>
+                                                    <li><a href="index-2.html.htm">Danh Sách Yêu Thích </a></li> *@
+                                                    <li><a href="/DangNhap/DangXuat">Đăng Xuất</a></li>
+                                                </ul>
+                                            </li>
+                                        }
+                                    }
 
 
-                                    @*   <li class="menu-item-has-children">
-                                    <a class="active" href="#">Home</a>
-                                    <ul class="sub-menu">
-                                    <li><a class="active" href="index.html.htm">Home style 1</a></li>
-                                    <li><a href="index-2.html.htm">Home style 2</a></li>
-                                    <li><a href="index-3.html.htm">Home style 3</a></li>
-                                    </ul>
-                                    </li>
-                                    <li class="menu-item-has-children">
-                                    <a href="#">Pages</a>
-                                    <ul class="sub-menu">
-                                    <li><a href="blog.html.htm">Archive</a></li>
-                                    <li><a href="contact.html.htm">Contact Us</a></li>
-                                    <li><a href="shop.html.htm">Shop</a></li>
-                                    <li><a href="shop-single.html.htm">Shop Single</a></li>
-                                    <li><a href="cart.html.htm">Cart</a></li>
-                                    <li><a href="checkout.html.htm">Checkout</a></li>
-                                    <li><a href="404.html.htm">Error 404</a></li>
-                                    <li><a href="login.html.htm">Login</a></li>
-                                    <li><a href="register.html.htm">Register</a></li>
-                                    </ul>
+
+                                   @*  <li class="menu-item-has-children">
+                                        <a href="#">Pages</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="blog.html.htm">Archive</a></li>
+                                            <li><a href="contact.html.htm">Contact Us</a></li>
+                                            <li><a href="shop.html.htm">Shop</a></li>
+                                            <li><a href="shop-single.html.htm">Shop Single</a></li>
+                                            <li><a href="cart.html.htm">Cart</a></li>
+                                            <li><a href="checkout.html.htm">Checkout</a></li>
+                                            <li><a href="404.html.htm">Error 404</a></li>
+                                            <li><a href="login.html.htm">Login</a></li>
+                                            <li><a href="register.html.htm">Register</a></li>
+                                        </ul>
                                     </li>
                                     <li><a href="lifestyle.html.htm">Lifestyle</a></li>
                                     <li><a href="foods.html.htm">Foods</a></li>
                                     <li><a href="business.html.htm">Business</a></li>
                                     <li><a href="travels.html.htm">Travel</a></li>
                                     <li class="menu-item-has-children">
-                                    <a href="#">Post</a>
-                                    <ul class="sub-menu">
-                                    <li><a href="blog.html.htm">Post right sidebar</a></li>
-                                    <li><a href="blog-left-sidebar.html.htm">Post left sidebar</a></li>
-                                    <li><a href="blog-fullwidth.html.htm">Post fullwidth</a></li>
-                                    <li class="menu-item-has-children">
-                                    <a href="#">Post details</a>
-                                    <ul class="sub-menu">
-                                    <li><a href="blog-single.html.htm">Post details right sidebar</a></li>
-                                    <li>
-                                    <a href="blog-single-left-sidebar.html.htm">
-                                    Post details left
-                                    sidebar
-                                    </a>
-                                    </li>
-                                    <li>
-                                    <a href="blog-single-fullwidth.html.htm">Post details fullwidth</a>
-                                    </li>
-                                    </ul>
-                                    </li>
-                                    </ul>
+                                        <a href="#">Post</a>
+                                        <ul class="sub-menu">
+                                            <li><a href="blog.html.htm">Post right sidebar</a></li>
+                                            <li><a href="blog-left-sidebar.html.htm">Post left sidebar</a></li>
+                                            <li><a href="blog-fullwidth.html.htm">Post fullwidth</a></li>
+                                            <li class="menu-item-has-children">
+                                                <a href="#">Post details</a>
+                                                <ul class="sub-menu">
+                                                    <li><a href="blog-single.html.htm">Post details right sidebar</a></li>
+                                                    <li>
+                                                        <a href="blog-single-left-sidebar.html.htm">
+                                                            Post details left
+                                                            sidebar
+                                                        </a>
+                                                    </li>
+                                                    <li>
+                                                        <a href="blog-single-fullwidth.html.htm">Post details fullwidth</a>
+                                                    </li>
+                                                </ul>
+                                            </li>
+                                        </ul>
                                     </li> *@
                                 </ul>
                             </div>
@@ -456,16 +492,15 @@
         });
     </script>
     <!-- #endregion -->
-
-   @*  <script>
-        ClassicEditor
-            .create(document.querySelector('#editor'))
-            .then(editor => {
-                console.log(editor);
-            })
-            .catch(error => {
-                console.error(error);
-            });
+    @*  <script>
+    ClassicEditor
+    .create(document.querySelector('#editor'))
+    .then(editor => {
+    console.log(editor);
+    })
+    .catch(error => {
+    console.error(error);
+    });
     </script> *@
 
     <script>
