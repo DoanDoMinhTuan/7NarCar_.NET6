@@ -1,0 +1,79 @@
+is_global = true
+build_property.TargetFramework = net6.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = 7NarCar
+build_property.RootNamespace = 7NarCar
+build_property.ProjectDir = C:\Users\pc\Desktop\7NarCar_Net\7NarCar_Net\7NarCar_Net\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 6.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\pc\Desktop\7NarCar_Net\7NarCar_Net\7NarCar_Net
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/BaiViet/BaiVietChuDe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFpVmlldFxCYWlWaWV0Q2h1RGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/BaiViet/DanhSachBaiViet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFpVmlldFxEYW5oU2FjaEJhaVZpZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/BaiViet/ThemMoiBaiViet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFpVmlldFxUaGVtTW9pQmFpVmlldC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/BaiViet/XemChiTietBaiViet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQmFpVmlldFxYZW1DaGlUaWV0QmFpVmlldC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/Components/Menu/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcG9uZW50c1xNZW51XERlZmF1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/DangNhap/DangKi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ05oYXBcRGFuZ0tpLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/DangNhap/DangNhap.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ05oYXBcRGFuZ05oYXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/QuanTri/CapNhatChuDe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhblRyaVxDYXBOaGF0Q2h1RGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/QuanTri/CapNhatThanhVien.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhblRyaVxDYXBOaGF0VGhhbmhWaWVuLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/QuanTri/DanhSachBaiViet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhblRyaVxEYW5oU2FjaEJhaVZpZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/QuanTri/DanhSachChuDe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhblRyaVxEYW5oU2FjaENodURlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/QuanTri/DanhSachThanhVien.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhblRyaVxEYW5oU2FjaFRoYW5oVmllbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/QuanTri/ThemChuDe.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUXVhblRyaVxUaGVtQ2h1RGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/pc/Desktop/7NarCar_Net/7NarCar_Net/7NarCar_Net/Views/Shared/_Layout7NarCar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQ3TmFyQ2FyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 

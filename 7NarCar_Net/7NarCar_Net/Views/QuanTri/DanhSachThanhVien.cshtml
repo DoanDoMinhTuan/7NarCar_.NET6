@@ -1,0 +1,75 @@
+﻿@using WebNews.Models;
+@model List<NguoiDung>
+@{
+    ViewData["Title"] = "DanhSachThanhVien";
+    Layout = "~/Views/Shared/_Layout7NarCar.cshtml";
+}
+
+<div class="wpo-breadcumb-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="wpo-breadcumb-wrap">
+                    <h2>Thành Viên</h2>
+                    <ul>
+                        <li><a href="https://localhost:3979/">Trang Chủ</a></li>
+                        <li><span>Danh Sách Thành Viên</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="wpo-blog-sponsored-section section-padding">
+    <div class="container">
+        <div class="wpo-section-title text-center mb-4">
+            <h2>Danh Sách Thành Viên</h2>
+        </div>
+        <div class="row">
+            <div class="wpo-blog-sponsored-wrap col-12">
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered align-middle text-center shadow-sm rounded">
+                        <thead class="table-dark">
+                            <tr>
+                                <th scope="col">Tài Khoản</th>
+                                <th scope="col">Họ Tên</th>
+                                <th scope="col">Số Bài Viết</th>
+                                <th scope="col">Số Bình Luận</th>
+                                <th scope="col">Lượt Yêu Thích</th>
+                                <th scope="col">Tùy Chọn</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.TaiKhoan</td>
+                                    <td>@item.Ho @item.Ten</td>
+                                    <td>@item.BaiViets.Count()</td>
+                                    <td>@item.BinhLuans.Count()</td>
+                                    <td>@item.LuotThiches.Count()</td>
+                                    <td>
+                                        <a href="~/QuanTri/CapNhatThanhVien?sTaiKhoan=@item.TaiKhoan"
+                                           class="btn btn-sm btn-primary me-1">Cập Nhật</a>
+
+                                        @if (item.TrangThai == 0)
+                                        {
+                                            <a href="~/QuanTri/KhoaThanhVien?sTaiKhoan=@item.TaiKhoan"
+                                               class="btn btn-sm btn-success">Đang Hoạt Động</a>
+                                        }
+                                        else
+                                        {
+                                            <a href="~/QuanTri/KhoaThanhVien?sTaiKhoan=@item.TaiKhoan"
+                                               class="btn btn-sm btn-danger">Đã Khóa</a>
+                                        }
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div> <!-- end container -->
+</section>

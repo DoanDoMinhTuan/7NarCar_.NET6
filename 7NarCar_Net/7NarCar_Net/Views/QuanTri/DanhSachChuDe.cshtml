@@ -1,0 +1,73 @@
+﻿@using WebNews.Models;
+@model List<ChuDe>
+@{
+    ViewData["Title"] = "Danh Sách Chủ Đề";
+    Layout = "~/Views/Shared/_Layout7NarCar.cshtml";
+}
+
+<div class="wpo-breadcumb-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="wpo-breadcumb-wrap">
+                    <h2>Chủ Đề</h2>
+                    <ul>
+                        <li><a href="https://localhost:3979/">Trang Chủ</a></li>
+                        <li><span>Danh Sách Chủ Đề</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="wpo-blog-sponsored-section section-padding">
+    <div class="container">
+        <div class="wpo-section-title d-flex justify-content-between align-items-center mb-3">
+            <h2>Danh Sách Chủ Đề</h2>
+            <a href="/QuanTri/ThemChuDe" class="btn btn-success">+ Thêm Chủ Đề</a>
+        </div>
+
+        <div class="row">
+            <div class="wpo-blog-sponsored-wrap">
+                <div class="wpo-blog-items">
+                    <div class="row">
+                        <table class="table table-bordered table-hover text-center align-middle">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Mã Chủ Đề</th>
+                                    <th>Tên Chủ Đề</th>
+                                    <th>Thuộc Danh Mục</th>
+                                    <th>Đường Dẫn</th>
+                                    <th>Tùy Chọn</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    <tr>
+                                        <td>@item.MaChuDe</td>
+                                        <td>@item.TenChuDe</td>
+                                        <td>@item.DanhMuc?.TenDanhMuc</td>
+                                        <td>@item.DuongDan</td>
+                                        <td>
+                                            <a href="/QuanTri/CapNhatChuDe?iMaChuDe=@item.MaChuDe" class="btn btn-warning btn-sm">Cập Nhật</a> |
+                                            @if (item.HienThi == true)
+                                            {
+                                                <a href="/QuanTri/AnChuDe?iMaChuDe=@item.MaChuDe" class="btn btn-primary btn-sm">Đang Hiển Thị</a>
+                                            }
+                                            else
+                                            {
+                                                <a href="/QuanTri/AnChuDe?iMaChuDe=@item.MaChuDe" class="btn btn-danger btn-sm">Ẩn</a>
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

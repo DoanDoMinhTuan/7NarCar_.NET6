@@ -1,0 +1,56 @@
+﻿@model WebNews.Models.ChuDe
+@{
+    ViewData["Title"] = "Thêm Chủ Đề";
+    Layout = "~/Views/Shared/_Layout7NarCar.cshtml";
+    var DanhSachDanhMuc = ViewBag.DanhMuc as IEnumerable<WebNews.Models.DanhMuc> ?? new List<WebNews.Models.DanhMuc>();
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4">Thêm Chủ Đề Mới</h2>
+
+    <form asp-action="ThemChuDe" asp-controller="QuanTri" method="post">
+        <!-- Tên chủ đề -->
+        <div class="form-group mb-3">
+            <label asp-for="TenChuDe" class="form-label"></label>
+            <input asp-for="TenChuDe" class="form-control" placeholder="Nhập tên chủ đề" />
+            <span asp-validation-for="TenChuDe" class="text-danger"></span>
+        </div>
+
+        <!-- Danh mục -->
+        <div class="form-group mb-3"> <label for="MaDanhMuc" class="form-label">Danh Mục</label> <select id="MaDanhMuc" class="form-select" asp-for="MaDanhMuc"> <option value="">-- Chọn danh mục --</option> @foreach (var item in DanhSachDanhMuc)
+                {
+                    <option value="@item.MaDanhMuc" @(Model != null && item.MaDanhMuc == Model.MaDanhMuc ? "selected" : "")> @item.TenDanhMuc </option>
+                } </select> <span asp-validation-for="MaDanhMuc" class="text-danger"></span> 
+        </div>
+
+        <!-- Đường dẫn -->
+        <div class="form-group mb-3">
+            <label asp-for="DuongDan" class="form-label"></label>
+            <input asp-for="DuongDan" class="form-control" placeholder="Nhập đường dẫn" />
+            <span asp-validation-for="DuongDan" class="text-danger"></span>
+        </div>
+
+        <!-- Nút chức năng -->
+        <button type="submit" class="btn btn-primary">Thêm Chủ Đề</button>
+        <a href="@Url.Action("DanhSachChuDe", "QuanTri")" class="btn btn-secondary">Quay lại</a>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        @if (TempData["SweetMessage"] != null)
+        {
+            var msg = TempData["SweetMessage"].ToString().Split('|');
+            <text>
+                Swal.fire({
+                    icon: '@msg[0].ToLower()',
+                    title: '@msg[1]',
+                    showConfirmButton: false,
+                    timer: 2000
+                });
+            </text>
+        }
+    </script>
+}

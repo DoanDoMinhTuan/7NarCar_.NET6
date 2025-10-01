@@ -1,0 +1,105 @@
+﻿@using WebNews.Models
+@model NguoiDung
+@{
+    ViewData["Title"] = "Cập Nhật Thành Viên";
+    Layout = "~/Views/Shared/_Layout7NarCar.cshtml";
+}
+
+<div class="wpo-breadcumb-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="wpo-breadcumb-wrap">
+                    <h2>Trang Chủ</h2>
+                    <ul>
+                        <li><a href="https://localhost:3979/">Trang Chủ</a></li>
+                        <li><span>Cập Nhật Thành Viên</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="wpo-checkout-area section-padding">
+    <div class="container">
+        <form id="myForm" asp-controller="QuanTri" asp-action="CapNhatThanhVien" method="post" enctype="multipart/form-data">
+            @Html.AntiForgeryToken()
+            <div class="checkout-wrap">
+                <div class="row">
+                    <!-- Form cập nhật -->
+                    <div class="col-lg-8 col-12">
+                        <div class="card shadow-sm rounded-3">
+                            <div class="card-body">
+                                <table class="table table-bordered table-striped align-middle">
+                                    <tbody>
+                                        <tr>
+                                            <th style="width:200px;">Mật Khẩu</th>
+                                            <td>
+                                                <input type="password" class="form-control" value="@Model.MatKhau" name="MatKhau" required />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Họ</th>
+                                            <td>
+                                                <input type="text" class="form-control" value="@Model.Ho" name="Ho" required />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Tên</th>
+                                            <td>
+                                                <input type="text" class="form-control" value="@Model.Ten" name="Ten" required />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Ngày Sinh</th>
+                                            <td>
+                                                <input type="date" class="form-control" name="NgaySinh" required value="@Model.NgaySinh.ToString("yyyy-MM-dd")" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <th>Giới Tính</th>
+                                            <td>
+                                                <select id="myDropdown" class="form-select" name="GioiTinh">
+                                                    <option value="1">Nữ</option>
+                                                    <option value="0">Nam</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <div class="d-flex justify-content-end mt-3">
+                                    <button class="btn btn-warning px-4" type="submit">Cập Nhật</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar phải -->
+                    <div class="col-lg-4 col-12">
+                        <div class="card shadow-sm rounded-3">
+                            <div class="card-body p-0">
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item fw-bold bg-light">Danh sách chủ đề</li>
+                                    @*@foreach (var item in Model)
+                                    {
+                                    <li class="list-group-item">
+                                    <a href="@item.DuongDan@item.MaChuDe">@item.TenChuDe</a>
+                                    </li>
+                                    }*@
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    // Lấy giá trị của @Model.GioiTinh từ code Razor
+    var gioiTinh = @Model.GioiTinh;
+    document.getElementById("myDropdown").value = gioiTinh.toString();
+</script>

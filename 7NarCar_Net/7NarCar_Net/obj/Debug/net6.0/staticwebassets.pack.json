@@ -1,0 +1,813 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\12a1d5a1-7fc9-45d3-934b-062f77c08477_Battista-Novantacinque-anh-.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\12a1d5a1-7fc9-45d3-934b-062f77c08477_Battista-Novantacinque-anh-.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\1b7a467f-b960-4546-9056-55c818c44357_Citroen-C5-Aircross-Sunroof.jpg4.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\1b7a467f-b960-4546-9056-55c818c44357_Citroen-C5-Aircross-Sunroof.jpg4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\1d130507-e04f-48a7-9599-85dd981d7dc8_BMW-M5-Tuned-By-Mansory-1 (Large).jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\1d130507-e04f-48a7-9599-85dd981d7dc8_BMW-M5-Tuned-By-Mansory-1 (Large).jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\21ac028b-a9fc-4ada-a047-98899654db92_Ducati-Scrambler-2.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\21ac028b-a9fc-4ada-a047-98899654db92_Ducati-Scrambler-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\25bbb97e-f509-4857-9977-1a0790315c42_FORD_territory_2025_anh_ (2).jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\25bbb97e-f509-4857-9977-1a0790315c42_FORD_territory_2025_anh_ (2).jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\26f9f632-e461-4b36-acc3-b0bf6a7c0315_brabus-1000_gt-63-s-e-performance-anh-6.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\26f9f632-e461-4b36-acc3-b0bf6a7c0315_brabus-1000_gt-63-s-e-performance-anh-6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\28c8c531-62e0-4110-9de4-095d1aba4376_bom-lop-xe-o-to.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\28c8c531-62e0-4110-9de4-095d1aba4376_bom-lop-xe-o-to.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\2b0dd485-b487-421f-ae45-d99b7ec64f15_Toyota-Land-Cruiser-anh- (9).jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\2b0dd485-b487-421f-ae45-d99b7ec64f15_Toyota-Land-Cruiser-anh- (9).jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\2dc37f33-a270-409f-8051-ce69ec04a5c2_Lanzante 95-59 - anh 1.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\2dc37f33-a270-409f-8051-ce69ec04a5c2_Lanzante 95-59 - anh 1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\2e81cfef-fe93-4180-8f93-f017e3b0eee1_Bugatti-Bolide-Manny-Khoshbin-3 (Large).jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\2e81cfef-fe93-4180-8f93-f017e3b0eee1_Bugatti-Bolide-Manny-Khoshbin-3 (Large).jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\3366066a-6414-4227-abbd-8bae373ef03b_xanhsm-50trieukh-sau1nam-02.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\3366066a-6414-4227-abbd-8bae373ef03b_xanhsm-50trieukh-sau1nam-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\345df788-a4b1-4c5c-9a6e-2d8b0383fea7_honda-viet-nam-anh-2.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\345df788-a4b1-4c5c-9a6e-2d8b0383fea7_honda-viet-nam-anh-2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\369eb180-3072-4d38-9dd1-8737e9c2ca50_Alpine-A390-anh-11.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\369eb180-3072-4d38-9dd1-8737e9c2ca50_Alpine-A390-anh-11.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\3e31e432-182b-432f-a952-2cbe54ed9733_Hyundai-Tucson-N-Line-anh-12.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\3e31e432-182b-432f-a952-2cbe54ed9733_Hyundai-Tucson-N-Line-anh-12.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\3f53487c-f416-45eb-9cbd-fcf6294f7b19_eccentrica-v12-pacchetto-titano-exterior-1.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\3f53487c-f416-45eb-9cbd-fcf6294f7b19_eccentrica-v12-pacchetto-titano-exterior-1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\43305079-2e99-4e62-b909-0f86cbee1143_Land Rover Defender 90 - anh-1.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\43305079-2e99-4e62-b909-0f86cbee1143_Land Rover Defender 90 - anh-1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\4910e57f-037b-4353-8171-2737d625565f_2026_hyundai_palisade_4_ (Large).jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\4910e57f-037b-4353-8171-2737d625565f_2026_hyundai_palisade_4_ (Large).jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\5399bef7-341d-47ae-ba26-c8cce7024f0d_(04)_Maserati MCPURA CIELO (1) Large.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\5399bef7-341d-47ae-ba26-c8cce7024f0d_(04)_Maserati MCPURA CIELO (1) Large.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\53efb4a8-565c-4853-aa3f-460354adba06_Mercedes_Benz_CLA_Shooting_Brake_EQ_13.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\53efb4a8-565c-4853-aa3f-460354adba06_Mercedes_Benz_CLA_Shooting_Brake_EQ_13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\572da81e-6825-47ea-aab8-c04fc253e0dd_novitec-ferrari-sf90-xx-stradale-exterior-4.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\572da81e-6825-47ea-aab8-c04fc253e0dd_novitec-ferrari-sf90-xx-stradale-exterior-4.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\5e7a9eb9-ccf6-482f-b3ee-fae1348cfd8b_one-off-aston-martin-valkyrie-for-sale-03.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\5e7a9eb9-ccf6-482f-b3ee-fae1348cfd8b_one-off-aston-martin-valkyrie-for-sale-03.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\61441230-8ce9-4793-adc1-58b6f30ffbb0_Porsche-Macan-EV.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\61441230-8ce9-4793-adc1-58b6f30ffbb0_Porsche-Macan-EV.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\63d43a7c-5b25-4c7b-8750-109cedd81172_BMW-Motorrad-M-1000-XR-606-8.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\63d43a7c-5b25-4c7b-8750-109cedd81172_BMW-Motorrad-M-1000-XR-606-8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\6522006c-386b-412f-ae9b-ed7970d86e9f_hydrogen engines.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\6522006c-386b-412f-ae9b-ed7970d86e9f_hydrogen engines.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\67e7e715-87b4-4161-b9e0-bfad47bd6bed_2 lớn.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\67e7e715-87b4-4161-b9e0-bfad47bd6bed_2 lớn.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\74c1d117-21bd-465c-9228-4e97cc05c06c_esp-tcs-10.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\74c1d117-21bd-465c-9228-4e97cc05c06c_esp-tcs-10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\7624b5b3-9b72-44db-b3da-f8ae4d1dee84_Pagani_Zonda_Kunlun_anh- (1).jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\7624b5b3-9b72-44db-b3da-f8ae4d1dee84_Pagani_Zonda_Kunlun_anh- (1).jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\76437305-27d2-4eb5-89bd-435438a7777a_Rolls-Royce-Cullinan-Novitec-anh-5.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\76437305-27d2-4eb5-89bd-435438a7777a_Rolls-Royce-Cullinan-Novitec-anh-5.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\796068c6-6c8d-4718-8503-0773ce3e4a36_2 lớn.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\796068c6-6c8d-4718-8503-0773ce3e4a36_2 lớn.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\79fb8e6e-aac2-4c46-9e9c-13faadb38279_Lotus-Emira-Turbo-SE-Purple-Haze 16x9 Large.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\79fb8e6e-aac2-4c46-9e9c-13faadb38279_Lotus-Emira-Turbo-SE-Purple-Haze 16x9 Large.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\884a4b9c-a182-47ff-84c2-e4cb1723569c_subaru-ky-niem-15-nam-anh-5.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\884a4b9c-a182-47ff-84c2-e4cb1723569c_subaru-ky-niem-15-nam-anh-5.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\8988da05-26f3-44d0-a3d5-591534fe2b8a_Rolls-Royce-Phantom-anh-15.jpg-1536x1024.webp",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\8988da05-26f3-44d0-a3d5-591534fe2b8a_Rolls-Royce-Phantom-anh-15.jpg-1536x1024.webp"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\8f270fa9-6e68-4ed0-a8f5-320bd943fe01_lotus-theory-1-concept-02.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\8f270fa9-6e68-4ed0-a8f5-320bd943fe01_lotus-theory-1-concept-02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\92f4f4fb-1db2-4cfa-9d17-94c8bbf34ebf_Lotus-C-01-3.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\92f4f4fb-1db2-4cfa-9d17-94c8bbf34ebf_Lotus-C-01-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\95724cfd-4d37-4055-9132-0c8299c8c75f_otto-atkinson-miller.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\95724cfd-4d37-4055-9132-0c8299c8c75f_otto-atkinson-miller.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\9701df34-1d38-4b9c-ab70-a5a8f41cb335_Ducati Panigale V4 Lamborghini 05.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\9701df34-1d38-4b9c-ab70-a5a8f41cb335_Ducati Panigale V4 Lamborghini 05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\9909c8b4-6e90-44e7-8b1d-21b6aac1a211_eccentrica-v12-pacchetto-titano-exterior-1.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\9909c8b4-6e90-44e7-8b1d-21b6aac1a211_eccentrica-v12-pacchetto-titano-exterior-1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\9bcb15e6-d5c9-4caf-bfb6-b151e62095a5_ducati-diavel-anh--2048x1185.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\9bcb15e6-d5c9-4caf-bfb6-b151e62095a5_ducati-diavel-anh--2048x1185.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\9cc77013-4108-4802-baea-4204ac78d544_vinfast-drgnfly-01.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\9cc77013-4108-4802-baea-4204ac78d544_vinfast-drgnfly-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\9efea744-f636-4c3f-9365-122a6ab71e98_maserati-gt-2-stradale-151-66be55ddbff5a.avif",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\9efea744-f636-4c3f-9365-122a6ab71e98_maserati-gt-2-stradale-151-66be55ddbff5a.avif"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\a42a30cd-0c67-4530-b6f5-5980c64fe715_The all-new Patrol NISMO_1 Large.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\a42a30cd-0c67-4530-b6f5-5980c64fe715_The all-new Patrol NISMO_1 Large.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\a5f1e000-2153-4dc4-857c-a95b84bedf2c_Ford Everest Sport bản đặc biệt anh 3.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\a5f1e000-2153-4dc4-857c-a95b84bedf2c_Ford Everest Sport bản đặc biệt anh 3.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\a7cdd687-f15d-47d5-8862-549a62936a46_ram 1500 anh-7.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\a7cdd687-f15d-47d5-8862-549a62936a46_ram 1500 anh-7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\b5ee702e-7952-4f15-bcc1-bfc291acb36e_RRS_SV_Carbon_F34_16x9_8K_SH001_v2_PR.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\b5ee702e-7952-4f15-bcc1-bfc291acb36e_RRS_SV_Carbon_F34_16x9_8K_SH001_v2_PR.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\b7547a5f-2d5b-4820-bd01-9e54ef8b6819_BMW-GS-one-millionth-BMW-R-1250-GS-2-2.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\b7547a5f-2d5b-4820-bd01-9e54ef8b6819_BMW-GS-one-millionth-BMW-R-1250-GS-2-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\bc29d953-eb9c-4f13-a262-e268c7668905_Koenigsegg-Regera.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\bc29d953-eb9c-4f13-a262-e268c7668905_Koenigsegg-Regera.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\bf048ab2-0c88-4744-9df8-70fff68b2250_byd-denza-z-concept-anh-2.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\bf048ab2-0c88-4744-9df8-70fff68b2250_byd-denza-z-concept-anh-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\cb76501e-588d-4a41-9b53-4faff3056e28_Chevrolet_Corvette_ZR1X_3_1.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\cb76501e-588d-4a41-9b53-4faff3056e28_Chevrolet_Corvette_ZR1X_3_1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\d6a2b0fa-17ab-4dd0-94ec-ca16b277806d_Rolls-Royce-Phantom-Dentelle-anh-.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\d6a2b0fa-17ab-4dd0-94ec-ca16b277806d_Rolls-Royce-Phantom-Dentelle-anh-.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\d7b70334-66a6-456b-a45b-7f5739ae45a8_vinfast_gumball3000saigon_15.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\d7b70334-66a6-456b-a45b-7f5739ae45a8_vinfast_gumball3000saigon_15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\dc6adc7c-1c83-400a-bd48-5b15a4613455_Infiniti_QX80_Sport_12.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\dc6adc7c-1c83-400a-bd48-5b15a4613455_Infiniti_QX80_Sport_12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\de8e6d7e-5587-437d-a21a-483644faf466_volvo-10mauxemoi-2026-01.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\de8e6d7e-5587-437d-a21a-483644faf466_volvo-10mauxemoi-2026-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\e2330e83-64e5-4beb-bc04-9a3f690cd6b6_Bentley EXP 15 anh 7.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\e2330e83-64e5-4beb-bc04-9a3f690cd6b6_Bentley EXP 15 anh 7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\e3a4c2bc-9801-453b-892c-138fbddd1f73_Siêu xe Honda NSX anh 8.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\e3a4c2bc-9801-453b-892c-138fbddd1f73_Siêu xe Honda NSX anh 8.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\e3efbd3e-ef9b-4bd6-b6ac-7e82fc679d8f_8-Flying-Spur-Black-Edition-1068x712.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\e3efbd3e-ef9b-4bd6-b6ac-7e82fc679d8f_8-Flying-Spur-Black-Edition-1068x712.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\eb61df8e-db87-4a92-868f-7e813132ef19_MINI John Cooper Works-anh--52.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\eb61df8e-db87-4a92-868f-7e813132ef19_MINI John Cooper Works-anh--52.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\ec370888-831a-473c-83de-2fad33780e78_Renault Rafale President-anh-24.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\ec370888-831a-473c-83de-2fad33780e78_Renault Rafale President-anh-24.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\ec748553-6c8b-4ee5-97f6-39930f747648_pagani-utopia-roadster-singapore-2-52476.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\ec748553-6c8b-4ee5-97f6-39930f747648_pagani-utopia-roadster-singapore-2-52476.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\f03a4547-d486-4694-826d-042b88091a02_ferrari-hybrid-anh-5.jpeg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\f03a4547-d486-4694-826d-042b88091a02_ferrari-hybrid-anh-5.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\f191cfaf-9231-4f5d-8d37-1d11ea214e47_Toyotas-EV-pintheran.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\f191cfaf-9231-4f5d-8d37-1d11ea214e47_Toyotas-EV-pintheran.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\f25654da-7688-494b-9057-c72740183a91_Audi-Exclusive-e-tron-GT-1.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\f25654da-7688-494b-9057-c72740183a91_Audi-Exclusive-e-tron-GT-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\f406e8bb-cbdd-4a09-a938-668a5519cbe6_BMW-iX3-50 xDrive-Neue-Klasse-anh-_3.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\f406e8bb-cbdd-4a09-a938-668a5519cbe6_BMW-iX3-50 xDrive-Neue-Klasse-anh-_3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\f4efab20-3b01-4d3f-9d5b-e71706bf296b_Mercedes-AMG GT2 Edition W16-anh-_2.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\f4efab20-3b01-4d3f-9d5b-e71706bf296b_Mercedes-AMG GT2 Edition W16-anh-_2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\f587b302-4063-4784-8ddf-ef3e6573ba9d_Avatr-anh-2.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\f587b302-4063-4784-8ddf-ef3e6573ba9d_Avatr-anh-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\f5dbd87a-8ebd-4ba6-855f-2084a9acc697_hennessey-venom-f5-m-roadster-01.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\f5dbd87a-8ebd-4ba6-855f-2084a9acc697_hennessey-venom-f5-m-roadster-01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\HinhAnh\\AnhBaiViet\\fa776a84-ddfc-4240-8bad-d1b4f1311dac_laixe-sosan-03.jpg",
+      "PackagePath": "staticwebassets\\Assets\\HinhAnh\\AnhBaiViet\\fa776a84-ddfc-4240-8bad-d1b4f1311dac_laixe-sosan-03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\animate.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\animate.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\component.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\component.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\flaticon.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\flaticon.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\jquery.fancybox.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\jquery.fancybox.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\odometer-theme-default.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\odometer-theme-default.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\owl.carousel.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\owl.carousel.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\owl.theme.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\owl.theme.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\owl.transitions.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\owl.transitions.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\responsive.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\responsive.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\slick-theme.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\slick-theme.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\slick.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\slick.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\swiper.min.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\swiper.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\css\\themify-icons.css",
+      "PackagePath": "staticwebassets\\Assets\\css\\themify-icons.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Demi.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Demi.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Demi.woff2",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Demi.woff2"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-DemiObl.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-DemiObl.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-DemiObl.woff2",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-DemiObl.woff2"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Heavy.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Heavy.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Heavy.woff2",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Heavy.woff2"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Light.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Light.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Light.woff2",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Light.woff2"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Medium.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Medium.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\FuturaPT-Medium.woff2",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\FuturaPT-Medium.woff2"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\flaticon.eot",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\flaticon.eot"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\flaticon.svg",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\flaticon.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\flaticon.ttf",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\flaticon.ttf"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\flaticon.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\flaticon.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\flaticon.woff2",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\flaticon.woff2"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\icomoon-1.eot",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\icomoon-1.eot"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\icomoon.eot",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\icomoon.eot"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\icomoon.svg",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\icomoon.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\icomoon.ttf",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\icomoon.ttf"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\icomoon.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\icomoon.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\slick-1.eot",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\slick-1.eot"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\slick.eot",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\slick.eot"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\slick.svg",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\slick.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\slick.ttf",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\slick.ttf"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\slick.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\slick.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\themify-1.eot",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\themify-1.eot"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\themify.eot",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\themify.eot"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\themify.svg",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\themify.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\themify.ttf",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\themify.ttf"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\fonts\\themify.woff",
+      "PackagePath": "staticwebassets\\Assets\\fonts\\themify.woff"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\Anhdaidiennam.jpg",
+      "PackagePath": "staticwebassets\\Assets\\images\\Anhdaidiennam.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\Anhdaidiennu.jpg",
+      "PackagePath": "staticwebassets\\Assets\\images\\Anhdaidiennu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\Single-title-shape2.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\Single-title-shape2.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\Assets\\images\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\avatar_cmt.avif",
+      "PackagePath": "staticwebassets\\Assets\\images\\avatar_cmt.avif"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\avatar_comment.jpg",
+      "PackagePath": "staticwebassets\\Assets\\images\\avatar_comment.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\blog\\ab.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\blog\\ab.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\blog\\ab2.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\blog\\ab2.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\blog\\blog-avater\\Anhdaidiennam.jpg",
+      "PackagePath": "staticwebassets\\Assets\\images\\blog\\blog-avater\\Anhdaidiennam.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\blog\\blog-avater\\Anhdaidiennu.jpg",
+      "PackagePath": "staticwebassets\\Assets\\images\\blog\\blog-avater\\Anhdaidiennu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\error-404.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\error-404.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\ft-icon\\1.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\ft-icon\\1.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\ft-icon\\2.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\ft-icon\\2.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\ft-icon\\3.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\ft-icon\\3.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\ft-icon\\4.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\ft-icon\\4.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\icon\\app.svg",
+      "PackagePath": "staticwebassets\\Assets\\images\\icon\\app.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\icon\\home.svg",
+      "PackagePath": "staticwebassets\\Assets\\images\\icon\\home.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\icon\\mail-2.svg",
+      "PackagePath": "staticwebassets\\Assets\\images\\icon\\mail-2.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\login.svg",
+      "PackagePath": "staticwebassets\\Assets\\images\\login.svg"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\logonews.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\logonews.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\images\\newslatter-bg.png",
+      "PackagePath": "staticwebassets\\Assets\\images\\newslatter-bg.png"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\Assets\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\js\\jquery-plugin-collection.js",
+      "PackagePath": "staticwebassets\\Assets\\js\\jquery-plugin-collection.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\js\\jquery.dlmenu.js",
+      "PackagePath": "staticwebassets\\Assets\\js\\jquery.dlmenu.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\js\\jquery.min.js",
+      "PackagePath": "staticwebassets\\Assets\\js\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\js\\modernizr.custom.js",
+      "PackagePath": "staticwebassets\\Assets\\js\\modernizr.custom.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\js\\script.js",
+      "PackagePath": "staticwebassets\\Assets\\js\\script.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\Assets\\sass\\style.css",
+      "PackagePath": "staticwebassets\\Assets\\sass\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\pc\\Desktop\\DACN_DoanDoMinhTuan_22200010811\\7NarCar_Net\\7NarCar_Net\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.7NarCar.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.7NarCar.props",
+      "PackagePath": "build\\7NarCar.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.7NarCar.props",
+      "PackagePath": "buildMultiTargeting\\7NarCar.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.7NarCar.props",
+      "PackagePath": "buildTransitive\\7NarCar.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,225 @@
+﻿@using WebNews.Models;
+@model List<BaiViet>
+﻿@{
+    ViewData["Title"] = "7NarCar - Cộng đồng đam mê xe";
+    Layout = "~/Views/Shared/_Layout7NarCar.cshtml";
+}﻿
+
+@{
+    IEnumerable<ChuDe> DanhSachChuDe = ViewBag.ChuDe as IEnumerable<ChuDe>;
+}
+<!-- start of wpo-blog-hero -->
+<div class="wpo-blog-hero-area">
+    <div class="container">
+        <div class="sortable-gallery">
+            <div class="gallery-filters"></div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="wpo-blog-grids gallery-container clearfix">
+                        @foreach (var item in Model)
+                        {
+                            // Hiển thị các bài viết mơí nhất 
+                            <div class="grid">
+                                <div class="img-holder">
+                                    <img src="~/Assets/HinhAnh/AnhBaiViet/@item.HinhAnh" alt="@item.TenBaiViet">
+                                    <div class="wpo-blog-content">
+                                        <h2>
+                                            <a href="~/BaiViet/XemChiTietBaiViet?iMaBaiViet=@item.MaBaiViet" class="thumb">
+                                                @item.TenBaiViet
+                                            </a>
+                                        </h2>
+                                        <ul>
+                                            <li>@item.NgayDang.ToString("dd-MM-yyyy")</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- end of wpo-blog-hero -->
+<!-- start of wpo-breacking-news -->
+
+<!-- end of wpo-breacking-news -->
+<!-- start wpo-blog-highlights-section -->
+<section class="wpo-blog-highlights-section">
+    <div class="container">
+        <div class="wpo-section-title">
+            <h2>Mới Nhất</h2>
+        </div>
+        <div class="row">
+            <div class="col col-lg-8 col-12">
+                <!-- start wpo-blog-section -->
+                <div class="wpo-blog-highlights-wrap">
+                    <div class="wpo-blog-items">
+                        <div class="row">
+                            @foreach (var item in Model) 
+                            {
+                                <div class="col col-lg-6 col-md-6 col-12">
+                                    <div class="wpo-blog-item">
+                                        <div class="wpo-blog-img">
+                                            <img src="~/Assets/HinhAnh/AnhBaiViet/@item.HinhAnh" alt="@item.TenBaiViet">
+                                            <div class="thumb">
+                                                @item.ChuDe.TenChuDe
+                                            </div>
+                                        </div>
+                                        <div class="wpo-blog-content">
+                                            <h2>
+                                                <a href="/BaiViet/XemChiTietBaiViet?iMaBaiViet=@item.MaBaiViet">
+                                                    @item.TenBaiViet
+                                                </a>
+                                            </h2>
+                                            <ul>
+                                                <li>@item.NgayDang.ToString("dd-MM-yyyy")</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+                <!-- end wpo-blog-section -->
+            </div>
+            <div class="col col-lg-4 col-12">
+                <div class="blog-sidebar">
+                    <div class="widget category-widget">
+                        <h3>Chủ Đề</h3>
+                        <ul>
+                            @foreach (var item in DanhSachChuDe)
+                            {
+                                <li><a href="@item.DuongDan@item.MaChuDe">@item.TenChuDe</a></li>
+                            }
+                        </ul>
+                    </div>
+                    <div class="widget recent-post-widget">
+                        <h3>Bài viết nổi bật</h3>
+                        <div class="posts">
+                            @foreach(var item in Model.Take(4)) //Lấy 4 bài viết ngẫu nhiên..
+                            {
+                            <div class="post">
+                                <div class="img-holder">
+                                        <img src="~/Assets/HinhAnh/AnhBaiViet/@item.HinhAnh" alt="@item.TenBaiViet" width="100%" >
+                                </div>
+                                <div class="details">
+                                    <li>@item.NgayDang.ToString("dd-MM-yyyy")</li>
+                                    <h4>
+                                        <a href="~/BaiViet/XemChiTietBaiViet?iMaBaiViet=@item.MaBaiViet">
+                                            @item.TenBaiViet
+                                        </a>
+                                    </h4>
+                                </div>
+                            </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> <!-- end container -->
+</section>
+<!-- end wpo-blog-highlights-section -->
+<!-- start wpo-blog-sponsored-section -->
+<section class="wpo-blog-sponsored-section section-padding">
+    <div class="container">
+        <div class="wpo-section-title">
+            <h2>Đánh giá xe</h2>
+        </div>
+        <div class="row">
+            <div class="wpo-blog-sponsored-wrap">
+                <div class="wpo-blog-items">
+                    <div class="row">
+                        <div class="col col-xl-3 col-lg-6 col-md-6 col-12">
+                            <div class="wpo-blog-item">
+                                <div class="wpo-blog-img">
+                                    <img src="https://carpassion.vn/wp-content/uploads/2024/08/volkswagen-viloran4.jpeg" alt="">
+                                    <div class="thumb">Rate</div>
+                                </div>
+                                <div class="wpo-blog-content">
+                                    <h2>
+                                        <a href="https://carpassion.vn/danh-gia-volkswagen-viloran-dau-la-ly-do-tao-nen-suc-hut/">
+                                            Đánh giá Volkswagen Viloran: Đâu là lý do chinh phục khách hàng Việt?
+                                        </a>
+                                    </h2>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-xl-3 col-lg-6 col-md-6 col-12">
+                            <div class="wpo-blog-item">
+                                <div class="wpo-blog-img">
+                                    <img src="https://carpassion.vn/wp-content/uploads/2024/05/bmw-xdrive-4.jpg" alt="">
+                                    <div class="thumb">Rate</div>
+                                </div>
+                                <div class="wpo-blog-content">
+                                    <h2>
+                                        <a href="https://carpassion.vn/kham-pha-suc-manh-xdrive-qua-hanh-trinh-bmw-x-venture-len-rung-xuong-bien/">
+                                            Khám phá sức mạnh xDrive qua hành trình BMW X-Venture lên rừng xuống biển
+                                        </a>
+                                    </h2>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-xl-3 col-lg-6 col-md-6 col-12">
+                            <div class="wpo-blog-item">
+                                <div class="wpo-blog-img">
+                                    <img src="https://carpassion.vn/wp-content/uploads/2024/07/KIA-SORENTO-Plus-in-Hybrid_61-Large.jpeg" alt="">
+                                    <div class="thumb">Rate</div>
+                                </div>
+                                <div class="wpo-blog-content">
+                                    <h2>
+                                        <a href="https://carpassion.vn/danh-gia-xe-kia-sorento-hev-sau-700-km-tien-nghi-hieu-suat-cao-va-tiet-kiem-nhien-lieu/">
+                                            Đánh giá xe Kia Sorento HEV sau 700 km: Tiện nghi, hiệu suất cao và tiết kiệm nhiên liệu
+                                        </a>
+                                    </h2>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col col-xl-3 col-lg-6 col-md-6 col-12">
+                            <div class="wpo-blog-item">
+                                <div class="wpo-blog-img">
+                                    <img src="https://i1-vnexpress.vnecdn.net/2023/12/02/VF-7-6.jpg?w=2400&h=0&q=100&dpr=1&fit=crop&s=5Olq8DHng8h8SOzNzg2xdQ&t=image" alt="">
+                                    <div class="thumb">Rate</div>
+                                </div>
+                                <div class="wpo-blog-content">
+                                    <h2>
+                                        <a href="https://carpassion.vn/tay-dua-offroad-danh-gia-vinfast-vf7-kha-nang-tang-toc-0-100-km-h-khong-thua-kem-sieu-xe-xe-the-thao/">
+                                            Tay đua offroad đánh giá Vinfast VF7: Khả năng tăng tốc 0-100 km/h không thua kém xe thể thao
+                                        </a>
+                                    </h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> <!-- end container -->
+</section>
+<!-- end wpo-blog-sponsored-section -->
+<!-- start wpo-subscribe-section -->
+
+
+
+<script>
+    function submitForm() {
+        var form = document.getElementById("myForm");
+        var formData = new FormData(form);
+
+        fetch("/Home/ThemMoiEmail", {
+            method: "POST",
+            body: formData
+        })
+            .then(response => {
+                // Xử lý response từ server nếu cần
+            })
+            .catch(error => {
+                // Xử lý lỗi nếu có
+                console.error('Error:', error);
+            });
+    }
+
+</script>
